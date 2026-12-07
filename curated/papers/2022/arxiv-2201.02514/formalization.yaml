@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2201.02514"
+  description: "Lean 4 formalization of \"Efficiency of ANS Entropy Encoders\" (arXiv:2201.02514)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Efficiency of ANS Entropy Encoders"
+    authors:
+      - "Dmitry Kosolobov"
+    id: "https://arxiv.org/abs/2201.02514"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2022
+    url: "https://arxiv.org/abs/2201.02514"
+    source_category: "arxiv"
+    arxiv: "2201.02514"
+    arxiv_version: "v4"
+    submitted_date: "2022-01-07"
+    note: "source_tarball_sha256=925801e53caf3723b175e03d18cc99dddbd246ba50f4d3ee1fa38032ee39a4f6"
+
+classification:
+  arxiv:
+    - "cs.IT"
+    - "cs.DS"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2610.14692"
+  description: "Lean 4 formalization of \"Diagonalization of skew-Hermitian dual quaternion matrices and $ϕ$-Hermitian dual quaternion matrices\" (arXiv:2610.14692)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Diagonalization of skew-Hermitian dual quaternion matrices and $ϕ$-Hermitian dual quaternion matrices"
+    authors:
+      - "Cailing Yao"
+      - "Bingzhe Hou"
+    id: "https://arxiv.org/abs/2610.14692"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2610.14692"
+    source_category: "arxiv"
+    arxiv: "2610.14692"
+    submitted_date: "2026-10-10"
+    updated_date: "2026-10-14"
+
+classification:
+  arxiv:
+    - "math.RA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md"
+
+review:
+  status: "agent-reviewed"

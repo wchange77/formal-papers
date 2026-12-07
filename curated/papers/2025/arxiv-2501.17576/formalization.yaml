@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv_2501_17576"
+  description: "Lean 4 formalization of \"Model-checking real-time systems: revisiting the alternating automaton route\" (arxiv:2501.17576)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Model-checking real-time systems: revisiting the alternating automaton route"
+    authors:
+      - "Patricia Bouyer"
+      - "B Srivathsan"
+      - "Vaishnavi Vishwanath"
+    id: "arxiv:2501.17576"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2501.17576"
+    source_category: "arxiv"
+    arxiv: "2501.17576"
+    arxiv_version: "v1"
+    submitted_date: "2025-01-29"
+    updated_date: "2025-01-29"
+    venue: "arXiv:2501.17576"
+    language: "en"
+
+classification:
+  arxiv:
+    - "cs.CC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/cslib-community/cslib-frontier"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

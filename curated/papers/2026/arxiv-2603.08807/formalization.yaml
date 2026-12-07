@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2603.08807"
+  description: "Lean 4 formalization of \"Time warping with Hellinger elasticity\" (arXiv:2603.08807)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Time warping with Hellinger elasticity"
+    authors:
+      - "Yuly Billig"
+    id: "https://arxiv.org/abs/2603.08807"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2603.08807"
+    source_category: "arxiv"
+    arxiv: "2603.08807"
+    arxiv_version: "v1"
+    submitted_date: "2026-03-09"
+    updated_date: "2026-03-11"
+
+classification:
+  arxiv:
+    - "cs.IR"
+    - "cs.DS"
+    - "math.MG"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (## Formalization Notes)"
+
+review:
+  status: "agent-reviewed"

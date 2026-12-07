@@ -1,0 +1,64 @@
+# Short Voting Codes For Practical Code Voting (`arXiv:2311.12710`)
+
+Formalization in Lean 4 of Florian Moser, *Short Voting Codes For Practical Code Voting* (`arXiv:2311.12710`, 2023), covering all definitions, algorithms, protocols, security and verifiability claims, and §3.4 extensions unconditionally under standard Lean axioms.
+
+## Source & Attribution
+
+- **Title**: *Short Voting Codes For Practical Code Voting*
+- **Author(s)**: Florian Moser
+- **Copyright**: Copyright © 2023 Florian Moser (retained under CC BY 4.0).
+- **Source**: https://arxiv.org/abs/2311.12710 (`arXiv:2311.12710`)
+- **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
+- **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+
+## Module Structure
+
+All declarations live in `namespace Papers.arxiv_2311_12710` across the five standalone modules below:
+
+| Module | Scope |
+| :--- | :--- |
+| `Papers/arxiv_2311_12710/Ballot.lean` | `PartialBallot`, `Ballot`, `orderedPermProd`, Algorithms 1–2 (`GenPartialBallot`, `MergePartialBallots`), `|C| = |P|`, uniform ballot secrecy under `≥ 1` honest CC, and `m`-out-of-`m` secret sharing (`Cslib.Crypto.Protocols.SecretSharing.Scheme`). |
+| `Papers/arxiv_2311_12710/Protocol.lean` | `ProtocolParams`, Protocols 1–3 (Setup, Cast Vote, Confirm Vote), Definition 1 (`C_Agre`), honest completeness, stateful per-CC execution (`ccExecStep`/`ccExecTrace`) and honest-CC state agreement, and universal verifiability of `C_Agre` proof exchange. |
+| `Papers/arxiv_2311_12710/Secrecy.lean` | Unconditional everlasting privacy of the voter–CC voting transcript (`0` statistical distance, Bayesian posterior invariance, `0` distinguishing advantage, `PerfectlySecret`), and computational vote secrecy with published `CtE` via a 2-step IND-CPA hybrid reduction. |
+| `Papers/arxiv_2311_12710/Verifiability.lean` | Exact `1 / n_v` single-try cast-as-intended and recorded-as-cast bounds, honest-CC confirmation implying `InVotesAgre`, abstaining-voter hash preimage reduction (`inversionExperiment`), eligibility/uniqueness/cast-binding invariants and EUF-CMA reductions (`eufCmaExperiment`), and tallied-as-recorded correctness. |
+| `Papers/arxiv_2311_12710/Extensions.lean` | §3.4 extensions: multi-issue `k`-out-of-`n` elections with varying eligibility and separate per-issue tallying, deterministic setup audit with exact hypergeometric detection probability, per-CC union bounds, and unconditional non-degenerate joint-hypothesis witness `protocol_joint_nonvacuity`. |
+
+## Formalized Results Map
+
+| Paper item (`main.tex`) | Lean declaration(s) in `Papers.arxiv_2311_12710` | Summary |
+| :--- | :--- | :--- |
+| Short voting codes (`main.tex:318, 337`) | `shortCodes_card_eq` | Every ballot's `PtC : Plain ≃ Code` yields `|Code| = |Plain|`. |
+| Algorithm 1 (`alg:GenPartialBallot`, `main.tex:401-419`) | `PartialBallot`, `genPartialBallotPMF`, `genPartialBallotProg`, `genPartialBallotPMF_eq_independent` | Uniform independent sampling of `(Ctvv, ca, cv, p)` over `Code → ZMod nv`, `ZMod na`, `ZMod nv`, `Equiv.Perm Code`. |
+| Algorithm 2 (`alg:MergePartialBallots`, `main.tex:422-442`) | `Ballot`, `orderedPermProd`, `mergePartialBallots`, `mergePartialBallotsUpdateEquiv` | Additive merging of `(Ctvv, ca, cv)` and non-abelian ordered permutation composition `∏_{i=1}^m p^(i)`. |
+| Ballot secrecy & secret sharing (`main.tex:401-442, 576`) | `mergePartialBallots_uniform_of_honest_cc`, `mergePartialBallots_components_uniform_of_honest_cc`, `honest_setup_ballot_indep_corrupt`, `ballotSecretSharingScheme_perfectlyPrivate`, `completePartialBallots_ca_eq_additiveShare` | One honest CC induces the exact uniform distribution on `Ballot`, independent of all `m - 1` corrupt shares, forming a perfectly private `m`-out-of-`m` secret-sharing scheme. |
+| Protocol 1: Setup (`formal-proto:setup-phase--establish-key-material`, `main.tex:445-464`) | `ProtocolParams`, `VoterSetup`, `setupVoterProg`, `VoterSetup.HonestSetupInv`, `mem_support_setupVoterProg_iff`, `setup_decrypt_ctE_ptc_eq` | Per-voter setup sampling, exact support characterization, and decryption recovery `Dec(CtE(PtC(P))) = some P`. |
+| Protocols 2 & 3: Cast & Confirm (`main.tex:472-532`) | `CCState`, `ccCastSign`, `ccCastFinalize`, `voterVerifyCast`, `ccConfirm`, `voterVerifyConfirm`, `honest_voting_completeness` | Stateful CC cast/confirm steps, voter verification checks, and end-to-end honest execution completeness. |
+| Definition 1 (`definition:votescag`, `main.tex:543-550`) | `TallyProof`, `ValidTallyProof`, `InVotesAgreForVoter`, `InVotesAgre`, `inVotesAgre_iff_exists_validTallyProof`, `agreedEntriesFromProofs`, `votesAgreFromProofs`, `ccExecStep`, `ccExecTrace`, `ccState_agreement_of_trace`, `universal_verifiability_sound`, `universal_verifiability_complete`, `universal_verifiability_ignore_invalid` | Exact Definition 1 (`C_Agre`), honest-CC state agreement across distinct private inputs and per-voter-ordered traces, and universal verifiability / Byzantine robustness of proof-based tally input extraction. |
+| Everlasting privacy (`main.tex:321`) | `VotingTranscriptView`, `everlasting_privacy_eq_dist`, `everlasting_privacy_statDist_zero`, `everlasting_privacy_posterior_eq_prior`, `everlasting_privacy_distAdvantage_zero`, `shortCodeEncScheme_perfectlySecret` | Exact distributional equivalence (`0` statistical distance, posterior invariance, perfect secrecy) of the voter–CC voting transcript for any two plain votes `p₀, p₁` against `m - 1` corrupt CCs. |
+| Vote secrecy with `CtE` (`main.tex:304, 321, 390`) | `FullVoterView`, `voteSecrecyExperiment`, `vote_secrecy_advantage_le_two_cpa`, `vote_secrecy_negligible_of_ind_cpa` | Tight 2-step IND-CPA hybrid reduction bounding full-view vote-secrecy advantage by `2 * Adv_CPA` and proving negligibility under IND-CPA. |
+| Cast-as-intended soundness (`main.tex:385, 487-505`) | `CastDeviationView`, `castDeviatingExperiment`, `cast_as_intended_guessing_prob` | Any adversary lacking honest CC `h`'s verification share `vv^(h)_C` guesses `VV_C` with probability exact `1 / n_v`. |
+| Recorded-as-cast soundness (`main.tex:385, 510-532`) | `UnconfirmedView`, `confirmUnconfirmedExperiment`, `recorded_as_cast_guessing_prob`, `recorded_as_cast_of_honest_cc_confirm` | Unconfirmed adversary guesses `CV` with probability exact `1 / n_v`; honest CC confirmation produces a `ValidTallyProof` witnessing `InVotesAgre`. |
+| Abstaining-voter preimage protection (`main.tex:384, 522, 545`) | `AbstainingVoterView`, `abstainingVoterConfirmExperiment`, `abstaining_voter_preimage_eq_inversion` | Exact equality between forging an abstaining voter's `CA` preimage and `Cslib.Crypto.inversionExperiment` on uniform `ZMod na`. |
+| Eligibility, uniqueness, & cast-binding (`main.tex:304, 340, 487-498, 543-550`) | `honestCCSigner`, `HonestCCLogInv`, `eligibility_and_uniqueness_of_honestCC_log`, `votesAgre_card_le_eligible`, `ccState_confirmed_agree_of_noForge`, `eligibility_violation_le_eufCma`, `cast_substitution_le_eufCma` | At most one agreed ciphertext per eligible voter (`|C_Agre| ≤ |Ids|`), confirmed-state agreement under no-forgery, and EUF-CMA reductions against `Signature.Scheme.eufCmaExperiment`. |
+| Tallied-as-recorded (`main.tex:538-550`) | `ValidVerifiableTally`, `tallied_as_recorded` | Under honest setup, PKE correctness, cast agreement, and a sound verifiable tally, the tally equals the multiset of confirmed voters' intended plain votes. |
+| Multi-issue `k`-out-of-`n` elections (`main.tex:562-570`) | `MultiIssueConfig`, `MultiIssuePartialBallot`, `MultiIssueBallot`, `mergeMultiIssuePartialBallots`, `mergeMultiIssue_uniform_of_honest_cc`, `ValidMultiIssueVote`, `validMultiIssueVote_ptc_image_iff`, `separateIssueTally`, `separateIssueTally_congr` | Per-issue code spaces and permutations, uniform secrecy under `≥ 1` honest CC, eligibility-aware `k`-out-of-`n` validation, and isolated per-issue tallying. |
+| Setup audit (`protocol:extensions:audit-setup`, `main.tex:572-578`) | `SetupAuditCheck`, `setupAuditCheck_iff_honestSetupInv`, `setup_audit_secrecy_of_honest_cc`, `setupAudit_miss_card_eq`, `setupAudit_miss_prob_eq`, `setupAudit_detect_prob_eq`, `setupAudit_detect_prob_eq_one_of_gt`, `setupAudit_detect_prob_ge_linear`, `setupAuditUnionDetectProb`, `setupAudit_detect_prob_le_union`, `setupAudit_union_detect_prob_eq_one_of_gt`, `setupAudit_union_detect_prob_ge_linear` | Deterministic audit soundness/completeness, unaudited ballot secrecy under `≥ 1` honest CC, exact hypergeometric detection `1 - C(|total| - c, n) / C(|total|, n)`, linear lower bound `n / |total|`, and per-CC union detection guarantees under `m - 1` corrupt CCs. |
+| Joint non-vacuity witness | `protocol_joint_nonvacuity` | Concrete unconditional witness (`m = 3`, `Plain = Code = Fin 3` with non-abelian `S_3`, `n_a = 17`, `n_v = 13`, `4` eligible voters out of `5`) jointly inhabiting all protocol structures and predicates. |
+
+## Upstream Libraries Reused
+
+This formalization builds directly on canonical cryptographic and probabilistic interfaces from `Mathlib`, `Cslib`, and `CslibFrontier`:
+
+- **Probability & Statistical Distance**: `Cslib.Probability.PMF` (`uniformOfFintype`, `posteriorDist`, `posteriorDist_eq_prior_of_outputIndist`), `Cslib.Probability.StatisticalDistance` (`dist`, `StatisticallyClose`), `CslibFrontier.Probability.PMF.{Bind,Uniform}`.
+- **Secret Sharing & Perfect Secrecy**: `Cslib.Crypto.Protocols.SecretSharing.{Scheme,Defs}`, `CslibFrontier.Crypto.Protocols.SecretSharing.AccessStructure.Additive` (`additiveShare`), `Cslib.Crypto.Protocols.PerfectSecrecy.{Defs,Basic,Encryption}` (`EncScheme`, `PerfectlySecret`).
+- **Probabilistic Programs, Oracles & Security Games**: `CslibFrontier.Languages.Probabilistic.{Basic,Vector}`, `CslibFrontier.Languages.Probabilistic.Oracle.RunState` (`runState`, `logOracle`, `runLogWith`), `CslibFrontier.Crypto.Game` and `Game.{Experiment,Inversion,Forgery,Order}` (`Experiment`, `succProbability`, `advantage`, `distAdvantage`, `Negligible`, `inversionExperiment`, `Signer`, `forgeExperiment`, `freshMessage`).
+- **Encryption & Signatures**: `CslibFrontier.Crypto.Computational.Encryption.Scheme` (`PKE`, `PKE.Correct`, `PKE.cpaExperiment`), `CslibFrontier.Crypto.TwoStage` (`TwoStage`, `MessagePair`, `lrExperiment`), and `CslibFrontier.Crypto.Computational.Signature.Scheme` (`Signature.Scheme`, `Signature.Forger`, `Signature.Scheme.Correct`, `Signature.Scheme.eufCmaExperiment`).
+
+## Modeling Notes
+
+- **Non-abelian voting-code permutations**: The paper's permutation group $\mathcal{P}_{|\mathcal{C}|}$ is modeled faithfully by `Equiv.Perm Code` with explicit ordered composition `orderedPermProd`, avoiding any commutativity assumption (tested on non-abelian $S_3$ in `protocol_joint_nonvacuity`).
+- **Honest-CC state agreement**: `ccExecStep` and `ccExecTrace` execute the actual per-CC transitions (`ccCastSign`, `ccCastFinalize`, `ccConfirm`) parameterized by each component's private signing key `sk` and `partialBallot`; `ccState_agreement_of_trace` proves full state equality across distinct private inputs and arbitrary interleavings across distinct voters, while `ccState_confirmed_agree_of_noForge` proves confirmed-ciphertext agreement across arbitrary valid states under unforgeability.
+- **Tally-input set `C_Agre`**: Definition 1 is formalized both as the ciphertext predicate `InVotesAgre` and as the proof-extracted per-voter deduplicated entry set `agreedEntriesFromProofs`, preserving multiplicity across distinct voters choosing the same plain vote while deduplicating repeated proofs for the same `(Id, E)`.
+- **Setup-audit sampling**: Both the exact `n`-element uniform audit (`setupAuditDetectProb`) and the per-CC subset union `A_h ∪ ⋃_{j ≠ h} A_j` (`setupAuditUnionDetectProb`) are formalized, showing that arbitrary choices by `m - 1` corrupt CCs cannot reduce detection below the honest CC's random sample bound.
+- **Security proofs**: Everlasting privacy, cast-as-intended single-try soundness, recorded-as-cast single-try soundness, and setup-audit detection are proved information-theoretically with exact probability equalities; computational vote secrecy, abstaining-voter confirmation protection, and eligibility/uniqueness/cast-binding are proved via explicit exact reductions to `PKE.cpaExperiment`, `inversionExperiment`, and `Signature.Scheme.eufCmaExperiment`.

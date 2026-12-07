@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2605.16709"
+  description: "Lean 4 formalization of \"Covert Multi-bit LLM Watermarking: An Information Theory and Coding Approach\" (arXiv:2605.16709)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Covert Multi-bit LLM Watermarking: An Information Theory and Coding Approach"
+    authors:
+      - "Sidong Guo"
+      - "Tyler Kann"
+      - "Teodora Baluta"
+      - "Matthieu R. Bloch"
+    id: "https://arxiv.org/abs/2605.16709"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2605.16709"
+    source_category: "arxiv"
+    arxiv: "2605.16709"
+    arxiv_version: "v2"
+    submitted_date: "2026-09-02"
+    updated_date: "2026-09-03"
+    venue: "arXiv cs.IT (2026)"
+    note: "source_tarball_sha256=cc19a65017ccd9b34c99d7ca771a9455a0c5580e7ea26dd3426bfbfc46503291"
+
+classification:
+  arxiv:
+    - "cs.IT"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

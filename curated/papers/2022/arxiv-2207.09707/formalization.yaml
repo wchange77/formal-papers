@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv_2207_09707"
+  description: "Lean 4 formalization of \"Careful Autonomous Agents in Environments With Multiple Common Resources\" (arXiv:2207.09707v1)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Careful Autonomous Agents in Environments With Multiple Common Resources"
+    authors:
+      - "Rodica Condurache"
+      - "Catalin Dima"
+      - "Madalina Jitaru"
+      - "Youssouf Oualhadj"
+      - "Nicolas Troquard"
+    id: "arxiv:2207.09707"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2022
+    url: "https://arxiv.org/abs/2207.09707v1"
+    source_category: "arxiv"
+    arxiv: "2207.09707"
+    arxiv_version: "v1"
+    doi: "10.4204/EPTCS.362.3"
+    language: "en"
+    note: "arXiv:2207.09707v1 (AREA 2022, EPTCS 362, pp. 17-28), open-access under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)."
+
+classification:
+  arxiv:
+    - "cs.LO"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+  - id: "https://github.com/cslib-community/cslib-frontier"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

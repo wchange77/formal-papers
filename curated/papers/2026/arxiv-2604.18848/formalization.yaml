@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2604.18848"
+  description: "Lean 4 formalization of \"Consensus and flocking with transmission and reaction delays\" (arXiv:2604.18848)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Consensus and flocking with transmission and reaction delays"
+    authors:
+      - "Elisa Continelli"
+      - "Jan Haskovec"
+      - "Cristina Pignotti"
+    id: "https://arxiv.org/abs/2604.18848"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2604.18848"
+    source_category: "arxiv"
+    arxiv: "2604.18848"
+    arxiv_version: "v1"
+    submitted_date: "2026-04-20"
+    updated_date: "2026-11-13"
+    doi: "10.1016/j.nonrwa.2026.104776"
+    note: "source_tarball_sha256=5a6efb9cbf7d03ee0515d983a7c014df1cfa1d5e90be60775f365eef4469a6cf"
+
+classification:
+  arxiv:
+    - "math.DS"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (Formalization Notes: Appendix A Lemma A.1 repaired with local AC; domain guard 0 < sigma for ceil(2*tau/sigma))"
+
+review:
+  status: "agent-reviewed"

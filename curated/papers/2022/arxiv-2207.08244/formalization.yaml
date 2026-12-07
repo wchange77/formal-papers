@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2207.08244"
+  description: "Lean 4 formalization of \"Finite Time Privacy Preserving Quantized Average Consensus with Transmission Stopping\" (arXiv:2207.08244)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Finite Time Privacy Preserving Quantized Average Consensus with Transmission Stopping"
+    authors:
+      - "Apostolos I. Rikos"
+      - "Christoforos N. Hadjicostis"
+      - "Karl H. Johansson"
+    id: "https://arxiv.org/abs/2207.08244"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2022
+    url: "https://arxiv.org/abs/2207.08244"
+    source_category: "arxiv"
+    arxiv: "2207.08244"
+    arxiv_version: "v1"
+    submitted_date: "2022-07-17"
+    updated_date: "2022-07-17"
+    venue: "arXiv eess.SY (2022)"
+
+classification:
+  arxiv:
+    - "eess.SY"
+    - "cs.SY"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

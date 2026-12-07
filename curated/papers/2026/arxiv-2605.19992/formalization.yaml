@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2605.19992"
+  description: "Lean 4 formalization of \"Robust synchronization for multi-agent systems governed by PDEs with observable and unobservable disturbances\" (arXiv:2605.19992)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Robust synchronization for multi-agent systems governed by PDEs with observable and unobservable disturbances"
+    authors:
+      - "Yongchun Bi"
+      - "Jun Zheng"
+      - "Guchuan Zhu"
+      - "Jiye Zhang"
+    id: "https://arxiv.org/abs/2605.19992"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2605.19992"
+    source_category: "arxiv"
+    arxiv: "2605.19992"
+    arxiv_version: "v1"
+    submitted_date: "2026-05-19"
+    updated_date: "2026-05-20"
+    venue: "arXiv eess.SY (2026)"
+
+classification:
+  arxiv:
+    - "eess.SY"
+    - "cs.SY"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

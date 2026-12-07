@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv_2203_11826"
+  description: "Lean 4 formalization of \"Reduction of Register Pushdown Systems with Freshness Property to Pushdown Systems in LTL Model Checking\" (arXiv:2203.11826v1)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Reduction of Register Pushdown Systems with Freshness Property to Pushdown Systems in LTL Model Checking"
+    authors:
+      - "Yoshiaki Takata"
+      - "Ryoma Senda"
+      - "Hiroyuki Seki"
+    id: "arxiv:2203.11826"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2022
+    url: "https://arxiv.org/abs/2203.11826"
+    source_category: "arxiv"
+    arxiv: "2203.11826"
+    arxiv_version: "v1"
+    doi: "10.1587/transinf.2022EDL8030"
+    language: "en"
+    note: "arXiv open-access under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)."
+
+classification:
+  arxiv:
+    - "cs.FL"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover/cslib"
+    relationship: "builds-on"
+  - id: "https://github.com/cslib-community/cslib-frontier"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

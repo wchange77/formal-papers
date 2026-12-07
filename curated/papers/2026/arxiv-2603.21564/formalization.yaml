@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2603.21564"
+  description: "Lean 4 formalization of \"Toward a Theory of Hierarchical Memory for Language Agents\" (arXiv:2603.21564)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Toward a Theory of Hierarchical Memory for Language Agents"
+    authors:
+      - "Yashar Talebirad"
+      - "Ali Parsaee"
+      - "Csongor Y. Szepesvari"
+      - "Amirhossein Nadiri"
+      - "Osmar Zaiane"
+    id: "https://arxiv.org/abs/2603.21564"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2603.21564"
+    source_category: "arxiv"
+    arxiv: "2603.21564"
+    arxiv_version: "v1"
+    submitted_date: "2026-03-23"
+    updated_date: "2026-03-24"
+
+classification:
+  arxiv:
+    - "cs.IR"
+    - "cs.AI"
+    - "cs.IT"
+    - "cs.SI"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

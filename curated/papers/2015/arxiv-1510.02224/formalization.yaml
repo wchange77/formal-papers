@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-1510.02224"
+  description: "Lean 4 formalization of \"Linear Quaternion Differential Equations: Basic Theory and Fundamental Results\" (arXiv:1510.02224)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Linear Quaternion Differential Equations: Basic Theory and Fundamental Results"
+    authors:
+      - "Kit Ian Kou"
+      - "Yong-Hui Xia"
+    id: "https://arxiv.org/abs/1510.02224"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2015
+    url: "https://arxiv.org/abs/1510.02224"
+    source_category: "arxiv"
+    arxiv: "1510.02224"
+    submitted_date: "2015-10-08"
+    updated_date: "2017-09-07"
+
+classification:
+  arxiv:
+    - "math.CA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

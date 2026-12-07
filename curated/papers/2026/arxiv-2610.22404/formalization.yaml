@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2610.22404"
+  description: "Lean 4 formalization of \"Aligning Information Theory and Formal Verification: A Lean Formalization of Rate-Distortion Theory\" (arXiv:2610.22404)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Aligning Information Theory and Formal Verification: A Lean Formalization of Rate-Distortion Theory"
+    authors:
+      - "Fubin Yan"
+      - "Ruxuan Dong"
+      - "Ruoxuan Shi"
+      - "Duolei Wang"
+      - "Kenneth W. Shum"
+    id: "https://arxiv.org/abs/2610.22404"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2610.22404"
+    source_category: "arxiv"
+    arxiv: "2610.22404"
+    arxiv_version: "v1"
+    submitted_date: "2026-10-14"
+    updated_date: "2026-10-19"
+    venue: "arXiv cs.IT (2026)"
+
+classification:
+  arxiv:
+    - "cs.IT"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

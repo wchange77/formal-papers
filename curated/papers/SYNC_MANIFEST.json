@@ -106,7 +106,11 @@
       "primary_category": "math.CO",
       "synced_date": "2026-12-07",
       "files": 19,
-      "bytes": 830125
+      "bytes": 830125,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2601.12423": {
       "year": 2026,
@@ -178,7 +182,11 @@
       "primary_category": "cs.DC",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 304646
+      "bytes": 304646,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2608.29418": {
       "year": 2026,
@@ -190,7 +198,11 @@
       "primary_category": "math",
       "synced_date": "2026-12-07",
       "files": 28,
-      "bytes": 1113394
+      "bytes": 1113394,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2607.09683": {
       "year": 2026,
@@ -202,7 +214,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 435254
+      "bytes": 435254,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2604.02659": {
       "year": 2026,
@@ -226,7 +242,11 @@
       "primary_category": "eess.SY",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 386622
+      "bytes": 386622,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2607.29525": {
       "year": 2026,
@@ -298,7 +318,11 @@
       "primary_category": "eess.AS",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 244005
+      "bytes": 244005,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2606.04358": {
       "year": 2026,
@@ -358,7 +382,11 @@
       "primary_category": "math.NA",
       "synced_date": "2026-12-07",
       "files": 17,
-      "bytes": 704857
+      "bytes": 704857,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2602.09127": {
       "year": 2026,
@@ -478,7 +506,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 262075
+      "bytes": 262075,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2604.27548": {
       "year": 2026,
@@ -490,7 +522,11 @@
       "primary_category": "math",
       "synced_date": "2026-12-07",
       "files": 20,
-      "bytes": 801276
+      "bytes": 801276,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2604.04987": {
       "year": 2026,
@@ -562,7 +598,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 475567
+      "bytes": 475567,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2604.24894": {
       "year": 2026,
@@ -598,7 +638,11 @@
       "primary_category": "cs.CV",
       "synced_date": "2026-12-07",
       "files": 18,
-      "bytes": 435637
+      "bytes": 435637,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2511.04232": {
       "year": 2025,
@@ -646,7 +690,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 330954
+      "bytes": 330954,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2506.03276": {
       "year": 2025,
@@ -682,7 +730,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 407719
+      "bytes": 407719,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2506.22922": {
       "year": 2025,
@@ -826,7 +878,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 365132
+      "bytes": 365132,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2504.17258": {
       "year": 2025,
@@ -874,7 +930,11 @@
       "primary_category": "math",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 222418
+      "bytes": 222418,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2511.03644": {
       "year": 2025,
@@ -898,7 +958,11 @@
       "primary_category": "cs.DS",
       "synced_date": "2026-12-07",
       "files": 16,
-      "bytes": 514733
+      "bytes": 514733,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2507.18976": {
       "year": 2025,
@@ -922,7 +986,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 434845
+      "bytes": 434845,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2502.10790": {
       "year": 2025,
@@ -994,7 +1062,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 169081
+      "bytes": 169081,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2501.16762": {
       "year": 2025,
@@ -1114,7 +1186,11 @@
       "primary_category": "math",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 316003
+      "bytes": 316003,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2405.18886": {
       "year": 2024,
@@ -1222,7 +1298,11 @@
       "primary_category": "eess.SY",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 406863
+      "bytes": 406863,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2409.16462": {
       "year": 2024,
@@ -1318,7 +1398,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 16,
-      "bytes": 515243
+      "bytes": 515243,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2402.11925": {
       "year": 2024,
@@ -1414,7 +1498,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 18,
-      "bytes": 637551
+      "bytes": 637551,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2403.00698": {
       "year": 2024,
@@ -1450,7 +1538,11 @@
       "primary_category": "eess.SY",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 258813
+      "bytes": 258813,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2407.06386": {
       "year": 2024,
@@ -1462,7 +1554,11 @@
       "primary_category": "math.PR",
       "synced_date": "2026-12-07",
       "files": 18,
-      "bytes": 693441
+      "bytes": 693441,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2409.00037": {
       "year": 2024,
@@ -1546,7 +1642,11 @@
       "primary_category": "eess.SY",
       "synced_date": "2026-12-07",
       "files": 17,
-      "bytes": 616698
+      "bytes": 616698,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2312.08053": {
       "year": 2023,
@@ -1570,7 +1670,11 @@
       "primary_category": "cs.RO",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 364645
+      "bytes": 364645,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2303.02324": {
       "year": 2023,
@@ -1606,7 +1710,11 @@
       "primary_category": "stat.ML",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 476733
+      "bytes": 476733,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2302.02214": {
       "year": 2023,
@@ -1666,7 +1774,11 @@
       "primary_category": "math.NA",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 294698
+      "bytes": 294698,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2304.05988": {
       "year": 2023,
@@ -1702,7 +1814,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 327573
+      "bytes": 327573,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2310.11028": {
       "year": 2023,
@@ -1750,7 +1866,11 @@
       "primary_category": "cs.DS",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 494587
+      "bytes": 494587,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2202.00113": {
       "year": 2022,
@@ -1774,7 +1894,11 @@
       "primary_category": "cs.RO",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 235818
+      "bytes": 235818,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2205.01088": {
       "year": 2022,
@@ -1894,7 +2018,11 @@
       "primary_category": "eess.IV",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 262920
+      "bytes": 262920,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2202.07432": {
       "year": 2022,
@@ -1918,7 +2046,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 401474
+      "bytes": 401474,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2203.02273": {
       "year": 2022,
@@ -1930,7 +2062,11 @@
       "primary_category": "math.RA",
       "synced_date": "2026-12-07",
       "files": 17,
-      "bytes": 479791
+      "bytes": 479791,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2202.02272": {
       "year": 2022,
@@ -1966,7 +2102,11 @@
       "primary_category": "eess.SP",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 518880
+      "bytes": 518880,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2209.06426": {
       "year": 2022,
@@ -2122,7 +2262,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 195828
+      "bytes": 195828,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2111.04491": {
       "year": 2021,
@@ -2134,7 +2278,11 @@
       "primary_category": "math.RA",
       "synced_date": "2026-12-07",
       "files": 9,
-      "bytes": 180520
+      "bytes": 180520,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2108.02655": {
       "year": 2021,
@@ -2146,7 +2294,11 @@
       "primary_category": "cs.DC",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 451147
+      "bytes": 451147,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2108.10411": {
       "year": 2021,
@@ -2158,7 +2310,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 470796
+      "bytes": 470796,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2109.03349": {
       "year": 2021,
@@ -2182,7 +2338,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 398965
+      "bytes": 398965,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2106.06906": {
       "year": 2021,
@@ -2206,7 +2366,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 340100
+      "bytes": 340100,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2103.16537": {
       "year": 2021,
@@ -2230,7 +2394,11 @@
       "primary_category": "stat.ML",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 324981
+      "bytes": 324981,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2102.02763": {
       "year": 2021,
@@ -2242,7 +2410,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 546609
+      "bytes": 546609,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2104.00863": {
       "year": 2021,
@@ -2266,7 +2438,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 361473
+      "bytes": 361473,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2109.02761": {
       "year": 2021,
@@ -2302,7 +2478,11 @@
       "primary_category": "math.RA",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 328672
+      "bytes": 328672,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2107.14509": {
       "year": 2021,
@@ -2314,7 +2494,11 @@
       "primary_category": "cs.DC",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 250415
+      "bytes": 250415,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2103.12441": {
       "year": 2021,
@@ -2338,7 +2522,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 231281
+      "bytes": 231281,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2004.12710": {
       "year": 2020,
@@ -2374,7 +2562,11 @@
       "primary_category": "eess.SP",
       "synced_date": "2026-12-07",
       "files": 9,
-      "bytes": 166277
+      "bytes": 166277,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-2003.12637": {
       "year": 2020,
@@ -2422,7 +2614,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 246103
+      "bytes": 246103,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-1707.08207": {
       "year": 2017,
@@ -2458,7 +2654,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 194904
+      "bytes": 194904,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-1605.01396": {
       "year": 2016,
@@ -2518,7 +2718,11 @@
       "primary_category": "math.ST",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 368603
+      "bytes": 368603,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
     },
     "arxiv-1205.1171": {
       "year": 2012,
@@ -2542,7 +2746,3731 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 20,
-      "bytes": 1157974
+      "bytes": 1157974,
+      "suites": [
+        "bridge_cast",
+        "xr_glasses"
+      ]
+    },
+    "arxiv-2603.28326": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.28326/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.8816,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 217958
+    },
+    "arxiv-2603.21564": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.21564/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.7943,
+      "primary_category": "cs.IR",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 200281
+    },
+    "arxiv-2610.11007": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.11007/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6963,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 25,
+      "bytes": 1074733
+    },
+    "arxiv-2609.24994": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.24994/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6655,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 720985
+    },
+    "arxiv-2610.30074": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.30074/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6607,
+      "primary_category": "cs.MA",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 265232
+    },
+    "arxiv-2606.13998": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.13998/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6564,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 151465
+    },
+    "arxiv-2603.13181": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.13181/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6482,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 147806
+    },
+    "arxiv-2605.20923": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.20923/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6357,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 219391
+    },
+    "arxiv-2606.15563": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.15563/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6327,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 394462
+    },
+    "arxiv-2610.28286": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.28286/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.625,
+      "primary_category": "cs.MA",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 676361
+    },
+    "arxiv-2608.01326": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.01326/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.611,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 162826
+    },
+    "arxiv-2607.03610": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.03610/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5906,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 27,
+      "bytes": 1365674
+    },
+    "arxiv-2601.00823": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.00823/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5636,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 334089
+    },
+    "arxiv-2607.18244": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.18244/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5468,
+      "primary_category": "cs.NI",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 204760
+    },
+    "arxiv-2607.05481": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.05481/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5436,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 181261
+    },
+    "arxiv-2609.20789": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.20789/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5301,
+      "primary_category": "cs.GT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 294236
+    },
+    "arxiv-2608.25099": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.25099/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5263,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 309722
+    },
+    "arxiv-2601.03768": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.03768/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.516,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 641546
+    },
+    "arxiv-2602.21730": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.21730/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5024,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 104431
+    },
+    "arxiv-2601.03330": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.03330/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5007,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 201800
+    },
+    "arxiv-2608.12693": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.12693/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4956,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 268294
+    },
+    "arxiv-2605.22426": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.22426/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4912,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 655907
+    },
+    "arxiv-2608.16311": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.16311/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4841,
+      "primary_category": "cs.HC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 266789
+    },
+    "arxiv-2610.13685": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.13685/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4759,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 458101
+    },
+    "arxiv-2602.21547": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.21547/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4714,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 177848
+    },
+    "arxiv-2605.06319": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.06319/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4682,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 384505
+    },
+    "arxiv-2606.29406": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.29406/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.46,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 271050
+    },
+    "arxiv-2603.21788": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.21788/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4453,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 350963
+    },
+    "arxiv-2606.20718": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.20718/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.431,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 191648
+    },
+    "arxiv-2610.30524": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.30524/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4294,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 189875
+    },
+    "arxiv-2604.26706": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.26706/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4285,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 232226
+    },
+    "arxiv-2608.01982": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.01982/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4213,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 374546
+    },
+    "arxiv-2609.26171": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.26171/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4199,
+      "primary_category": "cs.IR",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 190915
+    },
+    "arxiv-2608.03737": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.03737/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4161,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 533573
+    },
+    "arxiv-2605.19992": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.19992/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.41,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 25,
+      "bytes": 886493
+    },
+    "arxiv-2607.08961": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.08961/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4082,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 441953
+    },
+    "arxiv-2605.16709": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.16709/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4051,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 716712
+    },
+    "arxiv-2610.15847": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.15847/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4026,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 427660
+    },
+    "arxiv-2602.19121": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.19121/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4021,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 331023
+    },
+    "arxiv-2601.12361": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.12361/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3998,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 35,
+      "bytes": 1531473
+    },
+    "arxiv-2609.39233": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.39233/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3997,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 397019
+    },
+    "arxiv-2606.07701": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.07701/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3986,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 190908
+    },
+    "arxiv-2610.14692": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.14692/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3952,
+      "primary_category": "math.RA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 208297
+    },
+    "arxiv-2602.15409": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.15409/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.393,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 79251
+    },
+    "arxiv-2606.31030": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.31030/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3892,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 44,
+      "bytes": 2128313
+    },
+    "arxiv-2603.24882": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.24882/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3879,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 233904
+    },
+    "arxiv-2605.01721": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.01721/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3866,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 827326
+    },
+    "arxiv-2605.19131": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.19131/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3834,
+      "primary_category": "math.CO",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 1049963
+    },
+    "arxiv-2602.21248": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.21248/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.379,
+      "primary_category": "cs.DB",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 279101
+    },
+    "arxiv-2606.24880": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.24880/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.374,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 428154
+    },
+    "arxiv-2608.19593": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.19593/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3727,
+      "primary_category": "cs.RO",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 107218
+    },
+    "arxiv-2610.22404": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.22404/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3705,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 283484
+    },
+    "arxiv-2603.16182": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.16182/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3671,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 284839
+    },
+    "arxiv-2610.36458": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.36458/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3655,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 578494
+    },
+    "arxiv-2604.18848": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.18848/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3632,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 432039
+    },
+    "arxiv-2607.07728": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.07728/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3599,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 350235
+    },
+    "arxiv-2608.27263": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.27263/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3595,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 502344
+    },
+    "arxiv-2607.14999": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.14999/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3577,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 156038
+    },
+    "arxiv-2601.10808": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.10808/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3562,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 25,
+      "bytes": 850849
+    },
+    "arxiv-2601.00418": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.00418/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3554,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 178930
+    },
+    "arxiv-2605.13485": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.13485/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3547,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 591390
+    },
+    "arxiv-2603.08807": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.08807/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3518,
+      "primary_category": "cs.IR",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 422151
+    },
+    "arxiv-2602.14714": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.14714/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3501,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 568447
+    },
+    "arxiv-2604.26349": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.26349/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3486,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 329307
+    },
+    "arxiv-2601.10362": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.10362/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3434,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 448341
+    },
+    "arxiv-2608.08981": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.08981/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3423,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 395756
+    },
+    "arxiv-2501.16535": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2501.16535/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.7617,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 200794
+    },
+    "arxiv-2509.05586": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2509.05586/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6573,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 581388
+    },
+    "arxiv-2509.06872": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2509.06872/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6159,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 158424
+    },
+    "arxiv-2502.00138": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2502.00138/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6041,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 311489
+    },
+    "arxiv-2512.18238": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.18238/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5639,
+      "primary_category": "cs.DB",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 272382
+    },
+    "arxiv-2508.07963": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.07963/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5567,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 489532
+    },
+    "arxiv-2505.16037": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.16037/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5377,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 351625
+    },
+    "arxiv-2510.16336": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.16336/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5304,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 362999
+    },
+    "arxiv-2503.02116": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.02116/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5175,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 316644
+    },
+    "arxiv-2509.06912": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2509.06912/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5042,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 181887
+    },
+    "arxiv-2506.19689": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.19689/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5013,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 143165
+    },
+    "arxiv-2503.12684": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.12684/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4997,
+      "primary_category": "cs.MA",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 345710
+    },
+    "arxiv-2507.01780": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2507.01780/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4643,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 161318
+    },
+    "arxiv-2511.22380": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2511.22380/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4516,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 492172
+    },
+    "arxiv-2506.15467": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.15467/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4463,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 510088
+    },
+    "arxiv-2505.03627": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.03627/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4405,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 33,
+      "bytes": 1438241
+    },
+    "arxiv-2508.05124": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.05124/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4391,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 38,
+      "bytes": 1797252
+    },
+    "arxiv-2511.19252": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2511.19252/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4353,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 330793
+    },
+    "arxiv-2506.06409": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.06409/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4327,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 531175
+    },
+    "arxiv-2512.02873": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.02873/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4319,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 245490
+    },
+    "arxiv-2508.19141": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.19141/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4232,
+      "primary_category": "cs.NI",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 467971
+    },
+    "arxiv-2501.17576": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2501.17576/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4168,
+      "primary_category": "cs.CC",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 792103
+    },
+    "arxiv-2506.04215": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.04215/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4036,
+      "primary_category": "cs.MA",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 839634
+    },
+    "arxiv-2503.04583": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.04583/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.401,
+      "primary_category": "math.CO",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 215311
+    },
+    "arxiv-2504.19933": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2504.19933/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3935,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 359191
+    },
+    "arxiv-2512.11617": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.11617/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3907,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 568635
+    },
+    "arxiv-2504.00828": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2504.00828/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3857,
+      "primary_category": "cs.DB",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 352402
+    },
+    "arxiv-2501.07036": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2501.07036/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3835,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 282040
+    },
+    "arxiv-2502.02193": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2502.02193/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3812,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 180880
+    },
+    "arxiv-2512.21720": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.21720/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3798,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 157905
+    },
+    "arxiv-2501.11799": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2501.11799/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3721,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 210258
+    },
+    "arxiv-2507.11987": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2507.11987/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3621,
+      "primary_category": "cs.SC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 205593
+    },
+    "arxiv-2507.11897": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2507.11897/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3527,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 94092
+    },
+    "arxiv-2512.12016": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.12016/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3525,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 671035
+    },
+    "arxiv-2505.08559": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.08559/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3498,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 494140
+    },
+    "arxiv-2510.00079": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.00079/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3457,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 461746
+    },
+    "arxiv-2505.18833": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.18833/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3453,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 288004
+    },
+    "arxiv-2502.07368": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2502.07368/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3441,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 278966
+    },
+    "arxiv-2501.14585": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2501.14585/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3429,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 233083
+    },
+    "arxiv-2508.13399": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.13399/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3422,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 796209
+    },
+    "arxiv-2505.06056": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.06056/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3408,
+      "primary_category": "cs.DM",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 441020
+    },
+    "arxiv-2405.15652": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.15652/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.7427,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 254009
+    },
+    "arxiv-2405.06621": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.06621/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6916,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 458819
+    },
+    "arxiv-2411.10228": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.10228/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5933,
+      "primary_category": "cs.NI",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 189661
+    },
+    "arxiv-2410.14378": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.14378/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5476,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 19,
+      "bytes": 775857
+    },
+    "arxiv-2405.00423": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.00423/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5137,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 381874
+    },
+    "arxiv-2411.11054": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.11054/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4991,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 252888
+    },
+    "arxiv-2411.18746": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.18746/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4902,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 223980
+    },
+    "arxiv-2403.01025": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.01025/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4728,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 206279
+    },
+    "arxiv-2404.06736": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2404.06736/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4319,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 198599
+    },
+    "arxiv-2409.09812": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.09812/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4313,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 145320
+    },
+    "arxiv-2407.02167": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.02167/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4286,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 517187
+    },
+    "arxiv-2404.15359": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2404.15359/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4263,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 453571
+    },
+    "arxiv-2403.16637": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.16637/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4242,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 243466
+    },
+    "arxiv-2405.03017": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.03017/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4168,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 448722
+    },
+    "arxiv-2403.01558": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.01558/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4147,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 262039
+    },
+    "arxiv-2402.06941": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2402.06941/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4113,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 163064
+    },
+    "arxiv-2405.16792": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.16792/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4113,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 130286
+    },
+    "arxiv-2405.06585": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.06585/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3977,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 566528
+    },
+    "arxiv-2403.07760": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.07760/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3917,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 575104
+    },
+    "arxiv-2411.10289": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.10289/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.391,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 244301
+    },
+    "arxiv-2402.13948": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2402.13948/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3878,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 171044
+    },
+    "arxiv-2412.17776": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2412.17776/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3777,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 461751
+    },
+    "arxiv-2403.18916": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.18916/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.374,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 365166
+    },
+    "arxiv-2407.14705": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.14705/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3692,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 193839
+    },
+    "arxiv-2406.19880": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2406.19880/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3686,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 437051
+    },
+    "arxiv-2408.13487": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2408.13487/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3655,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 184356
+    },
+    "arxiv-2411.18790": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.18790/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3583,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 336121
+    },
+    "arxiv-2409.10979": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.10979/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3569,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 262771
+    },
+    "arxiv-2403.03868": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.03868/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3516,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 19,
+      "bytes": 668855
+    },
+    "arxiv-2401.07433": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2401.07433/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3494,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 328566
+    },
+    "arxiv-2410.14153": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.14153/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3489,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 400031
+    },
+    "arxiv-2410.12585": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.12585/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3438,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 147780
+    },
+    "arxiv-2310.07381": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.07381/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6643,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 380566
+    },
+    "arxiv-2305.10092": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.10092/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5654,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 326116
+    },
+    "arxiv-2305.06303": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.06303/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5486,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 453086
+    },
+    "arxiv-2303.10220": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2303.10220/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5453,
+      "primary_category": "cs.NI",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 339689
+    },
+    "arxiv-2310.20227": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.20227/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5266,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 244000
+    },
+    "arxiv-2312.04586": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2312.04586/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5221,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 219330
+    },
+    "arxiv-2305.06276": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.06276/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4686,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 441241
+    },
+    "arxiv-2303.14765": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2303.14765/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4673,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 224546
+    },
+    "arxiv-2310.05842": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.05842/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4625,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 587390
+    },
+    "arxiv-2312.14749": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2312.14749/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4605,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 418719
+    },
+    "arxiv-2311.12710": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2311.12710/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4544,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 296442
+    },
+    "arxiv-2305.01972": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.01972/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4519,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 207969
+    },
+    "arxiv-2302.14518": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2302.14518/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4338,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 444593
+    },
+    "arxiv-2305.01214": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.01214/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4331,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 320998
+    },
+    "arxiv-2307.05828": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2307.05828/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4268,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 428448
+    },
+    "arxiv-2311.09787": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2311.09787/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4251,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 167067
+    },
+    "arxiv-2308.02324": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2308.02324/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4137,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 438243
+    },
+    "arxiv-2309.12577": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2309.12577/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4137,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 447802
+    },
+    "arxiv-2306.08475": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2306.08475/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4119,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 127110
+    },
+    "arxiv-2307.07150": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2307.07150/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4083,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 19,
+      "bytes": 737158
+    },
+    "arxiv-2309.01963": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2309.01963/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4077,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 354540
+    },
+    "arxiv-2311.11774": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2311.11774/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.407,
+      "primary_category": "math.PR",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 281181
+    },
+    "arxiv-2306.07658": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2306.07658/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3933,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 552632
+    },
+    "arxiv-2306.09201": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2306.09201/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3828,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 612028
+    },
+    "arxiv-2308.15567": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2308.15567/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3727,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 256773
+    },
+    "arxiv-2302.05245": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2302.05245/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3714,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 464067
+    },
+    "arxiv-2306.02073": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2306.02073/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3703,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 697170
+    },
+    "arxiv-2310.03289": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.03289/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3702,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 600372
+    },
+    "arxiv-2310.08412": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.08412/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3693,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 184616
+    },
+    "arxiv-2303.05799": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2303.05799/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3683,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 133245
+    },
+    "arxiv-2302.01265": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2302.01265/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3629,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 275399
+    },
+    "arxiv-2305.00039": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.00039/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3559,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 341645
+    },
+    "arxiv-2308.13836": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2308.13836/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.353,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 581493
+    },
+    "arxiv-2302.06732": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2302.06732/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3401,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 271327
+    },
+    "arxiv-2212.14126": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2212.14126/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.6164,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 640200
+    },
+    "arxiv-2204.06079": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2204.06079/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.589,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 504723
+    },
+    "arxiv-2211.01341": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2211.01341/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5492,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 140503
+    },
+    "arxiv-2201.04642": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2201.04642/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5238,
+      "primary_category": "physics.soc-ph",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 184702
+    },
+    "arxiv-2207.09707": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2207.09707/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5233,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 41,
+      "bytes": 1809025
+    },
+    "arxiv-2206.05973": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2206.05973/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5168,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 215551
+    },
+    "arxiv-2205.11709": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2205.11709/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5088,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 137400
+    },
+    "arxiv-2212.02425": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2212.02425/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5074,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 221526
+    },
+    "arxiv-2201.02514": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2201.02514/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4642,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 500752
+    },
+    "arxiv-2202.13833": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2202.13833/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4608,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 137643
+    },
+    "arxiv-2206.09916": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2206.09916/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4585,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 509373
+    },
+    "arxiv-2209.03811": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2209.03811/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4508,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 685661
+    },
+    "arxiv-2205.07850": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2205.07850/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4454,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 216260
+    },
+    "arxiv-2211.15261": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2211.15261/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4248,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 603935
+    },
+    "arxiv-2204.10723": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2204.10723/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4234,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 279800
+    },
+    "arxiv-2209.12785": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2209.12785/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.402,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 265565
+    },
+    "arxiv-2210.10185": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2210.10185/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3907,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 443602
+    },
+    "arxiv-2203.11826": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2203.11826/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3863,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 674988
+    },
+    "arxiv-2203.14310": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2203.14310/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "sys_sched",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3716,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 55,
+      "bytes": 2431695
+    },
+    "arxiv-2210.13662": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2210.13662/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3647,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 557324
+    },
+    "arxiv-2204.01229": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2204.01229/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.361,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 288070
+    },
+    "arxiv-2202.11570": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2202.11570/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.354,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 337264
+    },
+    "arxiv-2204.06736": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2204.06736/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3492,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 302561
+    },
+    "arxiv-2207.08244": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2207.08244/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3417,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 376216
+    },
+    "arxiv-2108.01651": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2108.01651/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.51,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 541597
+    },
+    "arxiv-2112.09771": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2112.09771/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5077,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 317361
+    },
+    "arxiv-2101.00172": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2101.00172/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.49,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 212625
+    },
+    "arxiv-2102.03245": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2102.03245/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4859,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 492189
+    },
+    "arxiv-2104.09823": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2104.09823/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4693,
+      "primary_category": "cs.NI",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 490968
+    },
+    "arxiv-2106.11505": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2106.11505/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4691,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 774317
+    },
+    "arxiv-2109.08319": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2109.08319/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4659,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 507914
+    },
+    "arxiv-2109.11987": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2109.11987/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4456,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 204292
+    },
+    "arxiv-2107.01113": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2107.01113/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4336,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 8,
+      "bytes": 192182
+    },
+    "arxiv-2111.08471": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2111.08471/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4233,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 530198
+    },
+    "arxiv-2107.11847": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2107.11847/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4215,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 365762
+    },
+    "arxiv-2109.05356": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2109.05356/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4091,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 462811
+    },
+    "arxiv-2104.13556": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2104.13556/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4086,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 698239
+    },
+    "arxiv-2103.07234": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2103.07234/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4042,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 312214
+    },
+    "arxiv-2106.04365": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2106.04365/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3997,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 172745
+    },
+    "arxiv-2112.08826": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2112.08826/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3934,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 661157
+    },
+    "arxiv-2112.10529": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2112.10529/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3791,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 174335
+    },
+    "arxiv-2108.00090": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2108.00090/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3764,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 554360
+    },
+    "arxiv-2109.04630": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2109.04630/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3684,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 301485
+    },
+    "arxiv-2105.06009": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2105.06009/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3626,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 162259
+    },
+    "arxiv-2110.03045": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2110.03045/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3581,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 562371
+    },
+    "arxiv-2103.05172": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2103.05172/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3542,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 478232
+    },
+    "arxiv-2108.04523": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2108.04523/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3521,
+      "primary_category": "cs.FL",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 155644
+    },
+    "arxiv-2106.04364": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2106.04364/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3457,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 173188
+    },
+    "arxiv-2108.06719": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2108.06719/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3429,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 378278
+    },
+    "arxiv-2011.06935": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2011.06935/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.7191,
+      "primary_category": "cs.NI",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 224559
+    },
+    "arxiv-2009.11727": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2009.11727/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4942,
+      "primary_category": "cs.MA",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 174626
+    },
+    "arxiv-2006.10494": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2006.10494/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4854,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 170353
+    },
+    "arxiv-2003.13320": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2003.13320/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.475,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 490960
+    },
+    "arxiv-2005.06921": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2005.06921/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4613,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 341976
+    },
+    "arxiv-2011.10446": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2011.10446/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "net_mesh",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.451,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 420999
+    },
+    "arxiv-2011.07202": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2011.07202/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4199,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 249380
+    },
+    "arxiv-2012.14323": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2012.14323/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4105,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 244866
+    },
+    "arxiv-2011.14044": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2011.14044/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4069,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 488303
+    },
+    "arxiv-2006.03176": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2006.03176/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3777,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 305257
+    },
+    "arxiv-2012.13378": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2012.13378/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "video_cast",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3713,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 630103
+    },
+    "arxiv-2011.05663": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2011.05663/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3486,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 244256
+    },
+    "arxiv-1904.01147": {
+      "year": 2019,
+      "repo_name": "formal-papers-2019",
+      "repo_subdir": "arxiv/1904.01147/",
+      "upstream_commit": "9274a67ceb38922703dd3db367e7e84302c83026",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5604,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 430128
+    },
+    "arxiv-1910.09072": {
+      "year": 2019,
+      "repo_name": "formal-papers-2019",
+      "repo_subdir": "arxiv/1910.09072/",
+      "upstream_commit": "9274a67ceb38922703dd3db367e7e84302c83026",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3719,
+      "primary_category": "math",
+      "synced_date": "2026-12-07",
+      "files": 39,
+      "bytes": 1660389
+    },
+    "arxiv-1809.04339": {
+      "year": 2018,
+      "repo_name": "formal-papers-2018",
+      "repo_subdir": "arxiv/1809.04339/",
+      "upstream_commit": "f049b067bc61c28892c6aa83ca78c45e88ed4389",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4145,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 478944
+    },
+    "arxiv-1710.03398": {
+      "year": 2017,
+      "repo_name": "formal-papers-2017",
+      "repo_subdir": "arxiv/1710.03398/",
+      "upstream_commit": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.502,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 424976
+    },
+    "arxiv-1701.00021": {
+      "year": 2017,
+      "repo_name": "formal-papers-2017",
+      "repo_subdir": "arxiv/1701.00021/",
+      "upstream_commit": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4105,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 290358
+    },
+    "arxiv-1711.07135": {
+      "year": 2017,
+      "repo_name": "formal-papers-2017",
+      "repo_subdir": "arxiv/1711.07135/",
+      "upstream_commit": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4103,
+      "primary_category": "cs.DC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 428891
+    },
+    "arxiv-1703.07054": {
+      "year": 2017,
+      "repo_name": "formal-papers-2017",
+      "repo_subdir": "arxiv/1703.07054/",
+      "upstream_commit": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "track": "formal_verify",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4082,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 503326
+    },
+    "arxiv-1602.02148": {
+      "year": 2016,
+      "repo_name": "formal-papers-2016",
+      "repo_subdir": "arxiv/1602.02148/",
+      "upstream_commit": "3d3df5b702825f17f4224e2964643138b20abd8e",
+      "track": "security_privacy",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.5637,
+      "primary_category": "cs.CR",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 161622
+    },
+    "arxiv-1606.03641": {
+      "year": 2016,
+      "repo_name": "formal-papers-2016",
+      "repo_subdir": "arxiv/1606.03641/",
+      "upstream_commit": "3d3df5b702825f17f4224e2964643138b20abd8e",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4416,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 314675
+    },
+    "arxiv-1510.02224": {
+      "year": 2015,
+      "repo_name": "formal-papers-2015",
+      "repo_subdir": "arxiv/1510.02224/",
+      "upstream_commit": "86526e0c537b5df6b755a4ef734b7e76619cf309",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3462,
+      "primary_category": "math.CA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 343453
+    },
+    "arxiv-1402.6407": {
+      "year": 2014,
+      "repo_name": "formal-papers-2014",
+      "repo_subdir": "arxiv/1402.6407/",
+      "upstream_commit": "ebc9ccaf8547b33b47219f47a4171d6a061847c5",
+      "track": "context_kb",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4915,
+      "primary_category": "cs.DB",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 374872
+    },
+    "arxiv-1406.6167": {
+      "year": 2014,
+      "repo_name": "formal-papers-2014",
+      "repo_subdir": "arxiv/1406.6167/",
+      "upstream_commit": "ebc9ccaf8547b33b47219f47a4171d6a061847c5",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4179,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 566071
+    },
+    "arxiv-1109.2503": {
+      "year": 2011,
+      "repo_name": "formal-papers-2011",
+      "repo_subdir": "arxiv/1109.2503/",
+      "upstream_commit": "21319a761c2cd4756ca2b5c301849058c6bc8737",
+      "track": "pose_sync",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.3848,
+      "primary_category": "math.RA",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 408930
+    },
+    "arxiv-0804.3628": {
+      "year": 2008,
+      "repo_name": "formal-papers-2008",
+      "repo_subdir": "arxiv/0804.3628/",
+      "upstream_commit": "f350ee0841943bc3517626f0c3b6fc75730b0f26",
+      "track": "agent_collab",
+      "suites": [
+        "bridge_cast"
+      ],
+      "p_core": 0.4648,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 251858
     }
   },
   "runs": [
@@ -2552,6 +6480,15 @@
       "synced_now": 212,
       "total_synced": 212,
       "missing_upstream": 1
+    },
+    {
+      "suite": "bridge_cast",
+      "date": "2026-12-07",
+      "at_utc": "2026-12-07T08:16:25Z",
+      "synced_now": 248,
+      "already_present": 52,
+      "total_synced": 460,
+      "missing_upstream": 1
     }
   ],
   "missing_upstream": [
@@ -2559,6 +6496,13 @@
       "slug": "arxiv-2212.11593",
       "repo": "formal-papers-2022",
       "subdir": "arxiv/2212.11593",
+      "error": "missing in HEAD"
+    },
+    {
+      "slug": "arxiv-2212.11593",
+      "repo": "formal-papers-2022",
+      "subdir": "arxiv/2212.11593",
+      "suite": "bridge_cast",
       "error": "missing in HEAD"
     }
   ]

@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2505.16037"
+  description: "Lean 4 formalization of \"Causal LLM Routing: End-to-End Regret Minimization from Observational Data\" (arXiv:2505.16037)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Causal LLM Routing: End-to-End Regret Minimization from Observational Data"
+    authors:
+      - "Asterios Tsiourvas"
+      - "Wei Sun"
+      - "Georgia Perakis"
+    id: "https://arxiv.org/abs/2505.16037"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2505.16037"
+    source_category: "arxiv"
+    arxiv: "2505.16037"
+    arxiv_version: "v1"
+    submitted_date: "2025-12-03"
+    updated_date: "2026-01-05"
+
+classification:
+  arxiv:
+    - "cs.AI"
+    - "cs.CL"
+    - "cs.LG"
+    - "math.OC"
+    - "stat.ML"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

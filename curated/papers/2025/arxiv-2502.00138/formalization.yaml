@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2502.00138"
+  description: "Lean 4 formalization of \"JustAct: A Framework for Auditable Multi-Agent Systems Regulated by Inter-Organisational Policies\" (arXiv:2502.00138v5)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "JustAct: A Framework for Auditable Multi-Agent Systems Regulated by Inter-Organisational Policies"
+    authors:
+      - "Christopher A. Esterhuyse"
+      - "Tim Müller"
+      - "L. Thomas van Binsbergen"
+    id: "https://arxiv.org/abs/2502.00138"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2502.00138"
+    source_category: "arxiv"
+    arxiv: "2502.00138"
+    arxiv_version: "v5"
+    submitted_date: "2026-09-19"
+    updated_date: "2026-09-30"
+    doi: "10.46298/lmcs-22(3:9)2026"
+    venue: "Logical Methods in Computer Science, Volume 22, Issue 3 (September 22, 2026) lmcs:15187"
+    note: "source_tarball_sha256=2b67fc15a1e69be68c23c70c5cdfa294bff6477986086a878bda6a3cab50f557"
+
+classification:
+  arxiv:
+    - "cs.LO"
+    - "cs.DC"
+    - "cs.MA"
+    - "cs.PL"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

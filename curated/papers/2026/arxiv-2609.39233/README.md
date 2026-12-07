@@ -1,0 +1,40 @@
+# MultiTable: A Faster Hash Table at any Physical Load Factor up to and Including One (`arXiv:2609.39233v1`)
+
+Lean 4 formalization of the mathematical theory in Maksym Petkus, *MultiTable: A Faster Hash Table at any Physical Load Factor up to and Including One* (`arXiv:2609.39233v1`).
+
+## Source & Attribution
+
+- **Title**: *MultiTable: A Faster Hash Table at any Physical Load Factor up to and Including One*
+- **Author(s)**: Maksym Petkus
+- **Copyright**: Copyright © 2026 Maksym Petkus (retained under CC BY 4.0).
+- **Source**: https://arxiv.org/abs/2609.39233 (`arXiv:2609.39233v1`); arXiv cs.CR (2026)
+- **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
+- **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+
+## Scope
+
+All declarations in `Papers/arxiv_2609_39233/` are placed inside `namespace Papers.arxiv_2609_39233` and verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero custom axioms, zero imported megatheorems, and zero conditional conjecture assumptions.
+
+- **Formalized mathematical content**: Every mathematical model, definition, lemma, proposition, theorem, corollary, and exact probabilistic formula in `arXiv:2609.39233v1` — covering the multilevel random-oracle cascade model, bucket occupancy and collision counts (Section 3.1, Proposition 1, Lemma 1), the load-factor-one perfect table and its conditional lookup cost (Section 3.2, Definition 1, Theorem 1, Proposition 2), single-level exact mean overflow, stochastic monotonicity, bounded differences, multinomial negative association, tilted Chernoff quantiles, per-level envelope bounds, and the configurable-load efficient table (Section 3.3, Lemmas 2–6, Theorem 2, Proposition 3, Definition 2, Theorem 3, Remark 3), early tail truncation (Section 3.4, Corollary 1), the locality-preserving framed multitable composition (Section 6), logarithmic cascade depth and constant expected positive-lookup probe asymptotics (Appendix B, Proposition 4, Corollary 2), the improved factorial-moment multicollision bound (Appendix C, Proposition 5), and the exact per-step churn reachability/overflow product formulas and saturated first-replacement failure formula $1 - L s / q$ (Appendix E).
+- **Non-theorem empirical and heuristic material outside formal scope**: Hardware/Rust implementation layout, byte-filter and single-hash bit-rotation heuristics, and Apple M2 Pro throughput benchmarks against `hashbrown` (Section 5, Appendix A); qualitative resizing and cache-eviction prose (Section 4); the simulation-validated four-way numerical quantile approximation $\widehat{Q}$ (Section 3.5); the prose comparison with funnel hashing (Appendix F); and the mean-field Erlang-B, Wilkinson peakedness, and Gamma-closure churn heuristics and simulation tables (Section 7, Appendix E).
+
+## Shared Upstream Foundations
+
+- Multinomial negative association, disjoint-support zero–one criteria, and exponential-moment / MGF sub-multiplicativity are proved paper-independently in `PaperLib/Probability/Independence/MultinomialNegativeAssociation.lean` on top of `TauCeti.Probability.multinomialMeasure` and `PaperLib/Probability/Independence/NegativeAssociation.lean`.
+- Binomial size-bias truncated moments (`PaperLib/Probability/Distributions/BinomialSampling.lean`), multiplicative Chernoff bounds (`PaperLib/Probability/Concentration/MultiplicativeChernoff.lean`), and heterogeneous McDiarmid bounded-differences concentration (`PaperLib/Probability/Concentration/BoundedDifferences.lean`) are reused directly on `ProbabilityTheory.binomial` and `MeasureTheory.Measure.pi`.
+
+## Section-to-Module Mapping
+
+| Paper Section / Result (`arXiv:2609.39233v1`) | Lean Module | Key Declarations (`Papers.arxiv_2609_39233`) |
+|:--- |:--- |:--- |
+| §3.1 Single-level occupancy, CDF, Proposition 1, Lemma 1; App. C Proposition 5 | `Papers/arxiv_2609_39233/Occupancy.lean` | `IsUniformHashFamily`, `bucketOccupancy`, `hasLaw_bucketOccupancy_multinomial`, `hasLaw_bucketOccupancy_binomial`, `binomOccupancyCdf`, `binomOccupancyTail`, `integral_count_ge_eq`, `integral_count_ge_eq_companion`, `integral_count_le_eq`, `multicollisionEvent_subset_chain` |
+| §3.1 Multilevel random-oracle cascade model (`eq:overflow-def`) | `Papers/arxiv_2609_39233/Cascade.lean` | `IsRandomOracleHash`, `CanonicalCascadeSpace`, `cascadeIncoming`, `levelBucketLoad`, `levelStoredKeys`, `levelStoredCount`, `levelOverflow`, `IsLevelSaturated`, `AllLevelsSaturated`, `TerminalOverflow`, `totalStoredCount` |
+| §3.1–3.2 Sequential lookup probe counts, Abel summation & cascade probability chain | `Papers/arxiv_2609_39233/CascadeChain.lean` | `lookupProbeCount`, `negativeLookupProbes`, `sum_mul_levelStoredCount_eq_of_not_terminalOverflow`, `one_sub_mul_le_pow_sub`, `IsRandomOracleHash.measureReal_cascade_chain_ge` |
+| §3.2 Perfect table (Definition 1, Theorem 1, Proposition 2) & App. E exact churn formulas | `Papers/arxiv_2609_39233/PerfectTable.lean` | `perfectFeasibleSet`, `IsUniformHashFamily.pigeonhole_underfull`, `perfectDepth`, `perfectBucketCounts`, `perfectTable_capacity_eq`, `perfectTable_saturated_prob_ge`, `perfectTable_on_saturated`, `perfectTable_lookup_on_saturated`, `perfectTable_cond_expected_lookup_cost`, `measureReal_cascade_reach_and_overflow`, `perfectTable_replacement_accept_and_overflow` |
+| §3.3 Truncated mean, exact mean overflow, cap/monotonicity & McDiarmid (Lemmas 2–4, Theorem 2) | `Papers/arxiv_2609_39233/MeanOverflow.lean` | `singleLevelOverflow`, `singleLevelUnusedSlots`, `integral_bucketOccupancy_mul_ite_ge`, `expectedOverflow`, `integral_singleLevelOverflow_of_one_le`, `tendsto_expectedOverflow_atTop`, `cast_singleLevelOverflow_le_posPart_sub`, `measureReal_gt_singleLevelOverflow_le_of_le`, `measureReal_singleLevelOverflow_ge_integral_add_le` |
+| §3.3 Negative association, tilted quantiles & per-level envelope (Lemmas 5–6, Proposition 3) | `Papers/arxiv_2609_39233/OverflowBounds.lean` | `isNegAssociated_bucketOccupancy`, `singleLevelOverflow_eq_sub_sum_min`, `cast_singleLevelOverflow_eq_add_unusedSlots`, `tiltedOverflowQuantile`, `tiltedUnusedQuantile`, `measureReal_gt_tiltedOverflowQuantile_le`, `measureReal_gt_tiltedUnusedQuantile_le`, `levelBound`, `measureReal_gt_levelBound_le`, `levelBound_one_bucket` |
+| §3.3–3.4 Efficient table & active-tail refinement (Definition 2, Theorem 3, Remark 3) | `Papers/arxiv_2609_39233/EfficientTable.lean` | `efficientFeasibleSet`, `efficientDepth`, `efficientBucketCounts`, `efficientPlannedInput`, `efficientCapacity`, `EfficientCascadeGood`, `efficientTable_capacity_le`, `efficientTable_success_prob_ge`, `efficientTable_loadFactor_ge`, `efficientActiveLevels`, `efficientTable_success_prob_ge_activeLevels` |
+| §3.4 Depth truncation (Corollary 1) & §6 Framed table composition | `Papers/arxiv_2609_39233/DepthReduction.lean` | `exists_levelBound_lt_add_one`, `shortCircuitBuckets`, `shortCircuitBucketCounts`, `shortCircuitCapacity`, `shortCircuit_capacity_and_success_prob`, `efficientTable_subfeed_success_prob_ge`, `framedLoadTarget`, `framedTable_capacity_and_success_prob` |
+| App. B Logarithmic depth & constant expected positive-lookup probes (Proposition 4, Corollary 2) | `Papers/arxiv_2609_39233/Asymptotics.lean` | `depthBeta`, `depthThreshold`, `depthContraction`, `efficientPlannedInput_contraction`, `efficientDepth_le_log`, `isBigO_efficientDepth_log`, `EfficientCascadeGood.mean_lookupProbeCount_le`, `efficientTable_cond_expected_lookup_le`, `isBigO_canonicalCondExpectedLookup_one` |
+| Umbrella export | `Papers/arxiv_2609_39233.lean` | Re-exports all modules of `Papers.arxiv_2609_39233` |

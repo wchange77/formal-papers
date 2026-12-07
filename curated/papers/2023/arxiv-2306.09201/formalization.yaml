@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2306.09201"
+  description: "Lean 4 formalization of \"Tensor BM-Decomposition for Compression and Analysis of Video Data\" (arXiv:2306.09201)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Tensor BM-Decomposition for Compression and Analysis of Video Data"
+    authors:
+      - "Fan Tian"
+      - "Misha E. Kilmer"
+      - "Eric Miller"
+      - "Abani Patra"
+    id: "https://arxiv.org/abs/2306.09201"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2023
+    url: "https://arxiv.org/abs/2306.09201"
+    source_category: "arxiv"
+    arxiv: "2306.09201"
+    arxiv_version: "v1"
+    submitted_date: "2023-06-15"
+    updated_date: "2024-09-09"
+
+classification:
+  arxiv:
+    - "math.NA"
+    - "cs.NA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

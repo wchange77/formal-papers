@@ -1,0 +1,58 @@
+# Consensus between Epistemic Agents is Difficult (`arXiv:2201.04642v1`)
+
+Lean 4 formalization of the information-theoretic definitions, coupled stochastic dynamics, Gaussian statistics, and epistemic non-consensus results from Damian R. Sowinski, Jonathan Carroll-Nellenback, Jeremy M. DeSilva, Adam Frank, Gourab Ghoshal, Marcelo Gleiser, and Hari Seldon, *Consensus between Epistemic Agents is Difficult*, `arXiv:2201.04642v1` (2022), published in *Entropy* **24**(10), 1378 (`DOI: 10.3390/e24101378`).
+
+## Formalization Notes
+
+During formalization of `main_ArXiV.tex` (`arXiv:2201.04642v1`), four minor algebraic or sign discrepancies in the compiled manuscript were identified, corrected in the formalized definitions/theorems, and verified by compiling counterexample witnesses in `Papers/arxiv_2201_04642/ConsensusFailure.lean` (`section SourceErrataWitnesses`).
+
+1. **Mode-ordering and diagonal entries of the rotated noise covariance (`Appendix A1.2`, `main_ArXiV.tex`, lines `338`–`363`)**:
+   - **Note**: Defining $\mathbf{S} = [\mathbf{v}_0 \; \mathbf{v}_1]$ with $\tilde{\mathbf{A}}\mathbf{v}_0 = \mathbf{0}$ and $\tilde{\mathbf{A}}\mathbf{v}_1 = \mathbf{v}_1$ yields $\mathbf{S}^{-1}\tilde{\mathbf{A}}\mathbf{S} = \mathrm{diag}(0, 1)$, so the first coordinate $Y_1$ evolves as a Wiener process ($\lambda_0 = 0$) and the second coordinate $Y_2$ evolves as an Ornstein–Uhlenbeck process ($\lambda_1 = 1$), as stated in prose on line `364`. In lines `360`–`363`, the displayed ODEs for $(Y_1, Y_2)$ and $\boldsymbol{\Lambda} = \mathrm{diag}(1, 0)$ reverse the two diagonal entries, and in lines `352`–`354` the diagonal entries of $\mathbf{S}^{-1}\tilde{\mathbf{B}}\tilde{\mathbf{B}}^{\mathsf{T}}\mathbf{S}^{-\mathsf{T}}$ are likewise printed in swapped order ($\frac{1}{4}(1+a^2)(1+b^2)$ in `(1,1)` and $\frac{1}{4}((1+a^2)(1+b^2)-4ab)$ in `(2,2)`).
+   - **Formalization & Counterexample**: `similarityMatrixInv_mul_dimlessDrift_mul_similarityMatrix` and `rotatedNoiseCov_eq` (`CoupledDynamics.lean`) give the exact expressions matching $\mathbf{S} = [\mathbf{v}_0 \; \mathbf{v}_1]$ (consistent with the Wiener coefficient in the unnumbered two-time covariance display on line `411`), and `rotatedNoiseCov_erratum_witness` (`ConsensusFailure.lean`) verifies the mismatch at $(a, b) = (1, 1)$ and $(a, b) = (1/2, 3/5)$.
+
+2. **Overall sign of the slow-coupling matrix in the two-time covariance (`Appendix A2.1`, unnumbered `align*` display and `Eq. (12)`, `main_ArXiV.tex`, lines `418`–`420` and `450`–`452`)**:
+   - **Note**: Integrating $\int_{t_0}^{\min(t, t')} e^{-\tilde{\mathbf{A}}(t-s)}\tilde{\mathbf{B}}^2 e^{-\tilde{\mathbf{A}}^{\mathsf{T}}(t'-s)}\,ds$ produces the slow-coupling prefactor $\frac{a(1+b^2)-2b}{8}(1 - e^{-\min(t-t_0, t'-t_0)})$ multiplying
+     $$\begin{bmatrix} -(1+a)(1+e^{-|t-t'|}) & -(1+a)e^{-\max(t-t',0)} + (1-a)e^{-\max(t'-t,0)} \\ (1-a)e^{-\max(t-t',0)} - (1+a)e^{-\max(t'-t,0)} & (1-a)(1+e^{-|t-t'|}) \end{bmatrix}.$$
+     In the unnumbered two-time covariance display (lines `418`–`420`) and `Eq. (12)` (lines `450`–`452`), all four entries of this $2 \times 2$ matrix appear with the opposite sign (for example, $+(1+a)(1+e^{-|t-t'|})$ instead of $-(1+a)(1+e^{-|t-t'|})$ in entry `(1,1)`).
+   - **Formalization & Counterexample**: `twoTimeCovClosedForm`, `twoTimeCov_eq_closedForm`, and `twoTimeCov_add_dt_eq` (`GaussianStatistics.lean`) establish the exact integral identity, and `twoTimeCov_slow_sign_erratum_witness` (`ConsensusFailure.lean`) proves at $(a, b, t_0, t) = (0, 1/2, 0, 1)$ (for both $t' = 1$ and $t' = 2$) that the exact covariance entry exceeds $5/32$ while the printed sign yields a value strictly below $5/32$.
+
+3. **Normalization exponent of the $(N + 1)$-snapshot Gaussian history density (`Appendix A2.2`, `Eq. (15)`, `main_ArXiV.tex`, line `491`)**:
+   - **Note**: For $N$ past snapshots plus the present snapshot ($N + 1$ time points of a two-component state vector), the history vector $\mathbf{x}_N$ has dimension $2(N + 1)$, so the multivariate Gaussian normalization prefactor is $(2\pi)^{-(N+1)}|\boldsymbol{\Sigma}_N|^{-1/2}$ rather than $(2\pi)^{-N}|\boldsymbol{\Sigma}_N|^{-1/2}$ as printed in `Eq. (15)` on line `491`.
+   - **Formalization & Counterexample**: `gaussianHistoryLaw_density_prefactor` and `gaussianHistoryLaw_normalization_erratum_witness` (`ConsensusFailure.lean`) verify the exact prefactor $(2\pi)^{-(N+1)}$ for all $N \in \mathbb{N}$.
+
+4. **Sign orientation of directional dominance for $a > 0$ (`Section 2`, `main_ArXiV.tex`, lines `201`–`206` and Figure `3`)**:
+   - **Note**: In `Eqs. (4)–(5)`, $dX_1/dt = -\alpha_1(X_1 - X_2) + \beta_1\eta_1$ and $dX_2/dt = -\alpha_2(X_2 - X_1) + \beta_2\eta_2$, so when $a = (\alpha_1 - \alpha_2)/(\alpha_1 + \alpha_2) = 0.5$ ($\alpha_1 = 3\alpha_2$), $X_1$ relaxes more rapidly toward $X_2$ and $\mathcal{T}_{2 \to 1} > \mathcal{T}_{1 \to 2}$ ($\mathcal{I}_{12} < 0$), whereas lines `203`–`206` state that $1 \to 2$ dominates at $a = 0.5$. (Informally, the Figure `3` caption also prints $b = 0.03$, whereas the displayed crossover contour visually resembles the $b = 0.3$ panel in Figure `4`; this visual figure-caption comparison is not formally verified in Lean.)
+   - **Formalization & Counterexample**: `section2_crossover_sign_erratum_witness` (`ConsensusFailure.lean`) checks the $N = 1$ influence $\mathcal{I}_{12}^{(1)} < 0$ at $(a, b) = (1/2, 3/100)$, $t_0 = 0$, $t = 4 \ln 2$, $\Delta t = \ln 2$ (whereas Figure `3` displays $N = 4$), and `exists_positive_rate_epistemic_nonconsensus` proves the sign-reversal phenomenon across sampling timescales for positive-rate coupled processes at $N = 1$.
+
+## Source & Attribution
+
+- **Title**: *Consensus between Epistemic Agents is Difficult*
+- **Author(s)**: Damian R. Sowinski, Jonathan Carroll-Nellenback, Jeremy M. DeSilva, Adam Frank, Gourab Ghoshal, Marcelo Gleiser, Hari Seldon
+- **Copyright**: Copyright © 2022 Damian R. Sowinski, Jonathan Carroll-Nellenback, Jeremy M. DeSilva, Adam Frank, Gourab Ghoshal, Marcelo Gleiser, Hari Seldon (retained under CC BY 4.0).
+- **Source**: https://arxiv.org/abs/2201.04642 (`arXiv:2201.04642v1`); DOI: https://doi.org/10.3390/e24101378; arXiv physics.soc-ph (2022)
+- **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
+- **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+
+## Mathematical Scope
+
+All formalized definitions, identities, analytical derivations, and theorems are proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) inside `namespace Papers.arxiv_2201_04642` and exported via `Papers/arxiv_2201_04642.lean`:
+
+- **Formalized analytical content (`Section 2`, `Appendix A1`, `Appendix A2`)**:
+  - Mutual-information and conditional-entropy formulations of finite-history transfer entropy $\mathcal{T}_{2 \to 1}$ (`Eqs. (1)–(2)`), their equivalence on finite discrete alphabets, nonnegativity via the data-processing inequality, and vanishing under joint past independence.
+  - Normalized epistemic influence $\mathcal{I}_{ij} = (\mathcal{T}_{i \to j} - \mathcal{T}_{j \to i}) / (\mathcal{T}_{i \to j} + \mathcal{T}_{j \to i})$ (`Eq. (3)`), antisymmetry $\mathcal{I}_{ji} = -\mathcal{I}_{ij}$, boundedness in $[-1, 1]$, and characterization of saturation $|\mathcal{I}_{ij}| = 1$ if and only if exactly one directional transfer entropy vanishes.
+  - Dimensional and dimensionless coupled two-agent drift and noise operators $\mathbf{A}, \mathbf{B}, \tilde{\mathbf{A}}, \tilde{\mathbf{B}}$, natural time/length scales $\tau, \ell$, asymmetry parameters $a, b \in (-1, 1)$ (`Eqs. (4)–(7)` and `Appendix A1.1`, `Eqs. (8)–(9)`), normal-mode diagonalization $\mathbf{S}^{-1}\tilde{\mathbf{A}}\mathbf{S} = \mathrm{diag}(0, 1)$, rotated noise covariance (`Appendix A1.2`), idempotence $\tilde{\mathbf{A}}^2 = \tilde{\mathbf{A}}$, and closed-form matrix exponential $\exp((-t)\tilde{\mathbf{A}}) = \mathbf{I}_2 + (e^{-t} - 1)\tilde{\mathbf{A}}$ (`Appendix A1.3`).
+  - Deterministic mean trajectory $\boldsymbol{\mu}(t)$ and its large-time projection limit (`Appendix A2.1`, `Eqs. (10)–(11)`), exact closed-form two-time covariance integral $\boldsymbol{\Sigma}(t, t')$ (unnumbered `align*` display) and $\boldsymbol{\Sigma}(t, t + \Delta t)$ (`Eq. (12)`) decomposed into Wiener, slow-coupling, and fast-coupling modes, and symmetry and positive semidefiniteness of the $(N + 1)$-snapshot history covariance matrix $\boldsymbol{\Sigma}_N(\Delta t)$ (`Appendix A2.2`, `Eq. (14)`).
+  - Multivariate Gaussian belief density prefactor (`Appendix A2.2`, `Eq. (15)`), multivariate Gaussian block mutual information (`Appendix A2.3`, `Eq. (17)`), equivalence of the $N = 1$ determinant formula (unnumbered `align*` display) with `InformationTheory.gaussianCondMutualInfo`, symmetry vanishing at $(a, b) = (0, 0)$, and the main epistemic non-consensus theorems (`exists_asymmetric_process_epistemic_nonconsensus` and `exists_positive_rate_epistemic_nonconsensus`) exhibiting positive-rate coupled systems whose $N = 1$ epistemic influence changes sign across sampling intervals $\Delta t_1 < \Delta t_2$.
+- **Empirical & numerical boundaries**:
+  - Section 3 (*Climate Change vs Weather*) and Appendix A3 (*Mauna Loa Data*) report an empirical bootstrap analysis of external NOAA/WMO monthly atmospheric $\mathrm{CO}_2$ and temperature time series (`1958–2021`) rather than mathematical theorems; higher-memory ($N > 1$) contour plots in Section 2 are explored numerically in the paper rather than closed analytically.
+
+## Module Map
+
+| Module | Source Coverage | Key Declarations |
+|:--- |:--- |:--- |
+| `Papers/arxiv_2201_04642.lean` | Root umbrella | Re-exports all four formalization modules |
+| `Papers/arxiv_2201_04642/Influence.lean` | Section 2, `Eqs. (1)–(3)` | `historyWindow`, `uniformBackwardStencil`, `transferEntropy`, `condTransferEntropy`, `transferEntropy_eq_condTransferEntropy`, `transferEntropy_nonneg`, `influence`, `influence_swap`, `influence_mem_Icc`, `abs_influence_eq_one_iff`, `processInfluence` |
+| `Papers/arxiv_2201_04642/CoupledDynamics.lean` | Section 2 `Eqs. (4)–(7)`, Appendix `A1.1–A1.3`, `Eqs. (8)–(9)` | `driftMatrix`, `noiseMatrix`, `naturalTimeScale`, `naturalLengthScale`, `asymmetryParam`, `dimlessDrift`, `dimlessNoise`, `similarityMatrix`, `similarityMatrixInv`, `similarityMatrixInv_mul_dimlessDrift_mul_similarityMatrix`, `rotatedNoiseCov`, `exp_neg_smul_dimlessDrift` |
+| `Papers/arxiv_2201_04642/GaussianStatistics.lean` | Appendix `A2.1–A2.2`, `Eqs. (10)–(14)` and unnumbered `align*` display | `meanVec`, `tendsto_meanVec_apply_zero`, `tendsto_meanVec_apply_one`, `twoTimeCov`, `twoTimeCovClosedForm`, `twoTimeCov_eq_closedForm`, `twoTimeCov_add_dt_eq`, `historyCov`, `historyCov_posSemidef` |
+| `Papers/arxiv_2201_04642/ConsensusFailure.lean` | Section 2, Appendix `A2.2–A2.3`, `Eqs. (15), (17)` and unnumbered $N = 1$ `align*` display | `gaussianBlockMutualInfo`, `gaussianTransferEntropy21_N1`, `gaussianTransferEntropy12_N1`, `gaussianInfluenceN1`, `exists_asymmetric_process_epistemic_nonconsensus`, `exists_positive_rate_epistemic_nonconsensus`, `gaussianHistoryLaw_density_prefactor` |

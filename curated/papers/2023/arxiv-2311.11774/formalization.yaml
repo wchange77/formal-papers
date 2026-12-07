@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2311.11774"
+  description: "Lean 4 formalization of \"A simple consensus model for an increasing population of agents with i.i.d incoming opinions\" (arXiv:2311.11774)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "A simple consensus model for an increasing population of agents with i.i.d incoming opinions"
+    authors:
+      - "Ioannis Markou"
+    id: "https://arxiv.org/abs/2311.11774"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2023
+    url: "https://arxiv.org/abs/2311.11774"
+    source_category: "arxiv"
+    arxiv: "2311.11774"
+    submitted_date: "2025-06-23"
+    updated_date: "2025-10-03"
+    doi: "10.1016/j.spl.2024.110345"
+
+classification:
+  arxiv:
+    - "math.PR"
+    - "math.CA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md"
+
+review:
+  status: "agent-reviewed"
