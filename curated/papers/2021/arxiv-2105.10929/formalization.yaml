@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2105.10929"
+  description: "Lean 4 formalization of \"On the preservation of second integrals by Runge-Kutta methods\" (arXiv:2105.10929)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "On the preservation of second integrals by Runge-Kutta methods"
+    authors:
+      - "Benjamin K Tapley"
+    id: "https://arxiv.org/abs/2105.10929"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2021
+    url: "https://arxiv.org/abs/2105.10929"
+    source_category: "arxiv"
+    arxiv: "2105.10929"
+    submitted_date: "2021-05-23"
+
+classification:
+  arxiv:
+    - "math.NA"
+    - "cs.NA"
+    - "math-ph"
+    - "math.MP"
+    - "nlin.SI"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (## Formalization Notes)"
+
+review:
+  status: "agent-reviewed"

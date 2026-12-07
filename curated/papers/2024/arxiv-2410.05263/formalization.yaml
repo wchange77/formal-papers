@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2410.05263"
+  description: "Lean 4 formalization of \"Bias-Aware Conformal Prediction for Metric-Based Imaging Pipelines\" (arXiv:2410.05263)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Bias-Aware Conformal Prediction for Metric-Based Imaging Pipelines"
+    authors:
+      - "Matt Y. Cheung"
+      - "Tucker J. Netherton"
+      - "Laurence E. Court"
+      - "Ashok Veeraraghavan"
+      - "Guha Balakrishnan"
+    id: "https://arxiv.org/abs/2410.05263"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2024
+    url: "https://arxiv.org/abs/2410.05263"
+    source_category: "arxiv"
+    arxiv: "2410.05263"
+    arxiv_version: "v2"
+    submitted_date: "2026-01-25"
+    updated_date: "2026-01-27"
+    note: "source_tarball_sha256=2a1cf0a8aa3fe08f9a085510b3db557e8a56ca2d847e5b66c706fd6da835de5c"
+
+classification:
+  arxiv:
+    - "stat.ML"
+    - "cs.AI"
+    - "cs.LG"
+    - "math.ST"
+    - "stat.ME"
+    - "stat.TH"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

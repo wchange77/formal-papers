@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-1008.1916"
+  description: "Lean 4 formalization of \"Local convergence analysis of inexact Gauss-Newton like methods under majorant condition\" (arXiv:1008.1916v1)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Local convergence analysis of inexact Gauss-Newton like methods under majorant condition"
+    authors:
+      - "O. P. Ferreira"
+      - "M. L. N. Goncalves"
+      - "P. R. Oliveira"
+    id: "https://arxiv.org/abs/1008.1916"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-PDDC"
+    license_url: "https://creativecommons.org/licenses/publicdomain/"
+    author_endorsement: "not-contacted"
+    year: 2010
+    url: "https://arxiv.org/abs/1008.1916"
+    source_category: "arxiv"
+    arxiv: "1008.1916"
+    arxiv_version: "v1"
+    submitted_date: "2010-08-11"
+
+classification:
+  arxiv:
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (## Formalization Notes)"
+
+review:
+  status: "agent-reviewed"

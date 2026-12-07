@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2609.30819"
+  description: "Lean 4 formalization of \"Learning Provable Neural Network Observer for Uncertain Dynamical Systems\" (arXiv:2609.30819)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Learning Provable Neural Network Observer for Uncertain Dynamical Systems"
+    authors:
+      - "Zhangyi Wang"
+      - "Jiaxu Liu"
+      - "Song Chen"
+      - "Chao Xu"
+      - "Shengze Cai"
+    id: "https://arxiv.org/abs/2609.30819"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2609.30819"
+    source_category: "arxiv"
+    arxiv: "2609.30819"
+    arxiv_version: "v2"
+    submitted_date: "2026-10-14"
+    updated_date: "2026-10-15"
+    venue: "arXiv cs.LG (2026)"
+    note: "source_tarball_sha256=b10043199ea88e4f43095940edf8ffcbfd3d50b2796c5ff9ff872c17beae7817"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

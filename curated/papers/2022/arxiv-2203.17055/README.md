@@ -1,0 +1,43 @@
+# Certified machine learning: A posteriori error estimation for physics-informed neural networks (`arXiv:2203.17055v1`)
+
+## Formalization Notes
+
+The following minor typographical and precision discrepancies were identified in the compiled LaTeX source `HilU22.tex` (`arXiv:2203.17055v1`) during formalization. None of these affect the main error bounds (Theorems 3.1 and 3.3 and Lemma 3.5), which hold as formalized.
+
+1. **Sign of the residual forcing term in the linear error dynamics (`HilU22.tex:254`, `eq::ode_errorDynamics`, and `HilU22.tex:260`, proof of Theorem 3.3)**:
+   - *Source statement*: Defining the prediction error $e(t) := x(t) - \hat{x}(t)$ (`eq::ml_error`, `HilU22.tex:165`) and the residual $\mathcal{R}_{\hat{\varphi}}(t) := \dot{\hat{x}}(t) - f(t, \hat{x}(t))$ (`eq::residual`, `HilU22.tex:179`), the proof of Theorem 3.3 writes $\dot{e}(t) = A e(t) + \mathcal{R}_{\hat{\varphi}}(t)$ (`eq::ode_errorDynamics`) and $e(t) = \mathrm{e}^{At}(x_0 - \hat{x}_0) + \int_0^t \exp(A(t-s))\mathcal{R}_{\hat{\varphi}}(s)\,\mathrm{d}s$.
+   - *Discrepancy*: Because $\dot{\hat{x}}(t) = A\hat{x}(t) + \mathcal{R}_{\hat{\varphi}}(t)$ (`eq::ode_perturbed`), subtracting from $\dot{x}(t) = A x(t)$ gives $\dot{e}(t) = A e(t) - \mathcal{R}_{\hat{\varphi}}(t)$ and $e(t) = \mathrm{e}^{At}(x_0 - \hat{x}_0) - \int_0^t \exp(A(t-s))\mathcal{R}_{\hat{\varphi}}(s)\,\mathrm{d}s$. Taking norms yields the same bound because $\|-\mathcal{R}_{\hat{\varphi}}(s)\| = \|\mathcal{R}_{\hat{\varphi}}(s)\|$.
+   - *Formalization & counterexample*: Formalized with the exact minus sign in `Papers.arxiv_2203_17055.linear_error_dynamics` and `linear_error_variation_of_constants` ([`APosterioriError.lean`](Papers/arxiv_2203_17055/APosterioriError.lean)), with a scalar counterexample in `errata_linear_error_dynamics_sign` ([`Examples.lean`](Papers/arxiv_2203_17055/Examples.lean)).
+
+2. **Prefactor $\beta = 1$ for general diagonalizable matrices in the Euclidean 2-norm (`HilU22.tex:272-276`, `eq::spectral_abscissa`)**:
+   - *Source statement*: Following Theorem 3.3, the text states that if $A$ is diagonalizable, one may pick $\beta = 1$ and $\alpha = \max\{\Re(\lambda) \mid \lambda \text{ eigenvalue of } A\}$ (the spectral abscissa), where $\|\cdot\|$ is the Euclidean 2-norm (`HilU22.tex:126`).
+   - *Discrepancy*: In the Euclidean 2-norm, $\beta = 1$ holds when $A$ is normal (in particular, symmetric/Hermitian, so it admits a unitary eigenbasis), whereas a general non-normal diagonalizable matrix $A = P D P^{-1}$ satisfies $\|\mathrm{e}^{At}\|_2 \le \|P\|_2 \|P^{-1}\|_2 \mathrm{e}^{\alpha t}$ and may experience transient growth exceeding $\mathrm{e}^{\alpha t}$.
+   - *Formalization & counterexample*: Proved in general with $\beta = \|P\|_2 \|P^{-1}\|_2$ in `norm_exp_le_cond_mul_exp_spectralAbscissa` and with $\beta = 1$ under unitary conditioning in `thm_linear_rhs_spectralAbscissa_unitary` ([`APosterioriError.lean`](Papers/arxiv_2203_17055/APosterioriError.lean)), with a $2 \times 2$ diagonalizable counterexample $A = \begin{pmatrix} 0 & 2 \\ 0 & -1 \end{pmatrix}$ in `errata_nonnormal_diagonalizable_transient_growth` ([`Examples.lean`](Papers/arxiv_2203_17055/Examples.lean)).
+
+3. **Unsquared $\mu$ in the smoothed residual expression of Section V-A (`HilU22.tex:462`, `eq::smoothening`)**:
+   - *Source statement*: In Section V-A, the smooth upper limit of the residual is written as $\delta(t) = \sqrt{(\dot{x} + 2x)^2 + \mu}$ rather than $\sqrt{(\dot{x} + 2x)^2 + \mu^2}$ as defined in Section III (`eq::delta_construction`, `HilU22.tex:313`).
+   - *Discrepancy*: Squaring $\mu$ (as in `eq::delta_construction`) ensures dimensional consistency and guarantees $|\mathcal{R}_{\hat{\varphi}}(t)| \le \delta(t)$ for all $\mu \in \mathbb{R}$, whereas $\sqrt{(\dot{x} + 2x)^2 + \mu} < |\dot{x} + 2x|$ whenever $\mu < 0$.
+   - *Formalization & counterexample*: Formalized with $\mu^2$ via `smoothResidualBound` ([`Defs.lean`](Papers/arxiv_2203_17055/Defs.lean), [`QuadratureAndPinn.lean`](Papers/arxiv_2203_17055/QuadratureAndPinn.lean)), with a concrete numerical counterexample at $r = 1, \mu = -1/2$ in `errata_unsquared_mu_smoothening` ([`Examples.lean`](Papers/arxiv_2203_17055/Examples.lean)).
+
+## Source & Attribution
+
+- **Title**: *Certified machine learning: A posteriori error estimation for physics-informed neural networks*
+- **Author(s)**: Birgit Hillebrecht, Benjamin Unger
+- **Copyright**: Copyright © 2022 Birgit Hillebrecht, Benjamin Unger (retained under CC BY 4.0).
+- **Source**: https://arxiv.org/abs/2203.17055 (`arXiv:2203.17055v1`); DOI: https://doi.org/10.1109/IJCNN55064.2022.9892569; Proceedings of 2022 IEEE International Joint Conference on Neural Networks (IJCNN) (2022), 1-8
+- **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
+- **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+
+## Overview & Scope
+
+This formalization covers the mathematical definitions, a posteriori error estimates, quadrature bounds, physics-informed neural network (PINN) loss and subinterval selection identities, and analytical benchmark ODE systems of `arXiv:2203.17055v1` (`HilU22.tex`), proved completely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). Empirical TensorFlow/Adam/L-BFGS training runs and numerical plots reported in Section V are outside formal proof scope, while the underlying ODE dynamics, Lipschitz constants, spectral abscissa bounds, smooth candidate instantiations, and quadrature estimates are fully formalized.
+
+## Module Map
+
+- [`Papers/arxiv_2203_17055.lean`](Papers/arxiv_2203_17055/): Root umbrella module re-exporting all formalization components.
+- [`Papers/arxiv_2203_17055/Defs.lean`](Papers/arxiv_2203_17055/Defs.lean): Time horizon $\mathbb{T} = [0, t_{\mathrm{f}})$, classical IVP solutions (`IsODESolution`), spatial Lipschitz conditions (`IsLipschitzRHS`, `IsTimeDepLipschitzRHS`), prediction error (`predictionError`), ODE residual (`odeResidual`), error integral (`errorIntegral`), composite trapezoidal approximation (`trapezoidalErrorApprox`), quadrature error term (`trapezoidalIntegrationError`), smooth residual upper bound (`smoothResidualBound`), and PINN training loss functionals (`pinnDataLoss`, `pinnPhysicsLoss`, `pinnTotalLoss`, `expectedMLError`, `requiredSubintervals`).
+- [`Papers/arxiv_2203_17055/APosterioriError.lean`](Papers/arxiv_2203_17055/APosterioriError.lean): Uniqueness of IVP solutions (`ode_solution_unique`), time-dependent Lipschitz error bound (`norm_predictionError_le_timeDepLipschitz`), **Theorem 3.1** (`thm_core_result`), inhomogeneous linear error dynamics (`linear_error_dynamics`) and variation of constants (`linear_error_variation_of_constants`), **Theorem 3.3** (`thm_linear_rhs_of_exp_bound`, `thm_linear_rhs`), and diagonalizable / unitary spectral abscissa bounds (`norm_exp_le_cond_mul_exp_spectralAbscissa`, `thm_linear_rhs_spectralAbscissa_unitary`).
+- [`Papers/arxiv_2203_17055/QuadratureAndPinn.lean`](Papers/arxiv_2203_17055/QuadratureAndPinn.lean): **Lemma 3.5** composite trapezoidal rule error estimate (`lemma_trpz_rule`), smooth residual $C^3$ regularity (`contDiffOn_smoothResidualBound`), PINN data/physics/total loss properties (`pinnPhysicsLoss_one_eq`, `pinnTotalLoss_eq_zero_iff`), quadrature subinterval count guarantee $N_{\mathrm{SI}}$ (`trapezoidalIntegrationError_le_of_requiredSubintervals`), and error decomposition $E_{\mathrm{init}} + E_{\mathrm{PI}}$ (`norm_predictionError_le_init_add_pi`).
+- [`Papers/arxiv_2203_17055/Examples.lean`](Papers/arxiv_2203_17055/Examples.lean): Analytical formalization of Section V-A (1D linear ODE $\dot{x} = -2x$, exact solution $2\mathrm{e}^{-2t}$, spectral abscissa $\alpha = -2$, strict improvement over $L = 2$, and smooth $\tanh$ candidate certification), Section V-B (4D nonlinear inverted pendulum on a cart, $C^\infty$ regularity, global Lipschitz constant, and Theorem 3.1 / Lemma 3.5 instantiation), and compiling counterexamples for minor discrepancies recorded in `## Formalization Notes`.
+- `## Formalization Notes`: Formalization notes and minor statement discrepancies in `arXiv:2203.17055v1` accompanied by Lean-verified counterexamples.

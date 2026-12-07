@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2605.06479"
+  description: "Lean 4 formalization of \"Risk-Controlled Post-Processing of Decision Policies\" (arXiv:2605.06479)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Risk-Controlled Post-Processing of Decision Policies"
+    authors:
+      - "Sunay Joshi"
+      - "Tao Wang"
+      - "Hamed Hassani"
+      - "Edgar Dobriban"
+    id: "https://arxiv.org/abs/2605.06479"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2605.06479"
+    source_category: "arxiv"
+    arxiv: "2605.06479"
+    arxiv_version: "v1"
+    submitted_date: "2026-05-07"
+    updated_date: "2026-05-08"
+    venue: "arXiv stat.ML (2026)"
+
+classification:
+  arxiv:
+    - "stat.ML"
+    - "cs.LG"
+    - "math.ST"
+    - "stat.TH"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

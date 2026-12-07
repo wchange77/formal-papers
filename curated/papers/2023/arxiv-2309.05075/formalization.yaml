@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2309.05075"
+  description: "Lean 4 formalization of \"Secure Set-based State Estimation for Safety-Critical Applications under Adversarial Attacks on Sensors\" (arXiv:2309.05075)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Secure Set-based State Estimation for Safety-Critical Applications under Adversarial Attacks on Sensors"
+    authors:
+      - "M. Umar B. Niazi"
+      - "Michelle S. Chong"
+      - "Amr Alanwar"
+      - "Karl H. Johansson"
+    id: "https://arxiv.org/abs/2309.05075"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2023
+    url: "https://arxiv.org/abs/2309.05075"
+    source_category: "arxiv"
+    arxiv: "2309.05075"
+    arxiv_version: "v4"
+    doi: "10.1145/3837859"
+    venue: "M. Umar B. Niazi, Michelle S. Chong, Amr Alanwar, and Karl H. Johansson. 2026. Secure Set-based State Estimation for Safety-Critical Applications under Adversarial Attacks on Sensors. ACM Trans. Cyber-Phys. Syst. 1, 1 (January 2026)"
+    note: "source_tarball_sha256=35247e8757295f72824a38442bec9612af80d9eda830a32a6ce14b68a2115e2c"
+
+classification:
+  arxiv:
+    - "eess.SY"
+    - "cs.SY"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

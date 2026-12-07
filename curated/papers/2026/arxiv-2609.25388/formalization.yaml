@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2609.25388"
+  description: "Lean 4 formalization of \"PICPIs: Prediction-Interval-Conditional Prediction Intervals\" (arXiv:2609.25388)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "PICPIs: Prediction-Interval-Conditional Prediction Intervals"
+    authors:
+      - "Xuelin Yang"
+      - "Baihe Huang"
+      - "Yilong Hou"
+      - "Guido Imbens"
+      - "Michael I. Jordan"
+    id: "https://arxiv.org/abs/2609.25388"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2609.25388"
+    source_category: "arxiv"
+    arxiv: "2609.25388"
+    arxiv_version: "v2"
+    submitted_date: "2026-10-13"
+    updated_date: "2026-10-14"
+    note: "source_tarball_sha256=1b49ac0517be616e1fc2ca0c9c2233d769b2709c03cb38d0921d7a77b3db2fb0"
+
+classification:
+  arxiv:
+    - "stat.ML"
+    - "cs.AI"
+    - "cs.LG"
+    - "math.ST"
+    - "stat.ME"
+    - "stat.TH"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2312.05833"
+  description: "Lean 4 formalization of \"Data-Driven Robust Covariance Control for Uncertain Linear Systems\" (arXiv:2312.05833)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Data-Driven Robust Covariance Control for Uncertain Linear Systems"
+    authors:
+      - "Joshua Pilipovsky"
+      - "Panagiotis Tsiotras"
+    id: "https://arxiv.org/abs/2312.05833"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2023
+    url: "https://arxiv.org/abs/2312.05833"
+    source_category: "arxiv"
+    arxiv: "2312.05833"
+    arxiv_version: "v1"
+    submitted_date: "2023-12-10"
+    updated_date: "2024-05-18"
+
+classification:
+  arxiv:
+    - "eess.SY"
+    - "cs.SY"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

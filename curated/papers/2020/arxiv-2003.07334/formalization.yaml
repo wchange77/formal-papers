@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2003.07334"
+  description: "Lean 4 formalization of \"Exponential convergence of recursive least squares with forgetting factor for multiple-output systems\" (arXiv:2003.07334)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Exponential convergence of recursive least squares with forgetting factor for multiple-output systems"
+    authors:
+      - "Sven Brüggemann"
+      - "Robert R. Bitmead"
+    id: "https://arxiv.org/abs/2003.07334"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2020
+    url: "https://arxiv.org/abs/2003.07334"
+    source_category: "arxiv"
+    arxiv: "2003.07334"
+    arxiv_version: "v1"
+    submitted_date: "2020-03-16"
+
+classification:
+  arxiv:
+    - "math.OC"
+    - "cs.SY"
+    - "eess.SY"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

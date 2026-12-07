@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2105.10641"
+  description: "Lean 4 formalization of \"Analysis of Contractions in System Graphs: Application to State Estimation\" (arXiv:2105.10641)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Analysis of Contractions in System Graphs: Application to State Estimation"
+    authors:
+      - "Mohammadreza Doostmohammadian"
+      - "Themistoklis Charalambous"
+      - "Miadreza Shafie-khah"
+      - "Hamid R. Rabiee"
+      - "Usman A. Khan"
+    id: "https://arxiv.org/abs/2105.10641"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2021
+    url: "https://arxiv.org/abs/2105.10641"
+    source_category: "arxiv"
+    arxiv: "2105.10641"
+    arxiv_version: "v1"
+    submitted_date: "2021-05-22"
+
+classification:
+  arxiv:
+    - "eess.SY"
+    - "cs.SI"
+    - "cs.SY"
+    - "math.DS"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (## Formalization Notes)"
+
+review:
+  status: "agent-reviewed"

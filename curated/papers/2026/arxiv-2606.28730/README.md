@@ -1,0 +1,50 @@
+# Full Conformal Prediction under Stochastic Non-Conformity Measure
+
+Lean 4 formalization of Thanawat Sornwanee, *"Full Conformal Prediction under Stochastic Non-Conformity Measure"*, `arXiv:2606.28730` (2026).
+
+## Source & Attribution
+
+- **Title**: *Full Conformal Prediction under Stochastic Non-Conformity Measure*
+- **Author(s)**: Thanawat Sornwanee
+- **Copyright**: Copyright © 2026 Thanawat Sornwanee (retained under CC BY 4.0).
+- **Source**: https://arxiv.org/abs/2606.28730 (`arXiv:2606.28730`); arXiv math.ST (2026)
+- **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
+- **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+
+## Mathematical Scope
+
+All definitions, algorithms, lemmas, corollaries, theorems, counterexamples, and strict hierarchy separations in `arXiv:2606.28730` are formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), without external megatheorems or conditional open-conjecture assumptions. All paper-specific declarations reside inside `namespace Papers.arxiv_2606_28730`.
+
+### Highlights
+
+1. **Permutation Rank $p$-Values and Deterministic Full Conformal Prediction** (`PermutationPValue.lean`):
+   - Measurable total preorders (`MeasurableLE`, with instances for second-countable order-closed topologies, order duals, countable discrete spaces, and the non-antisymmetric plane `FirstCoordPreorder`).
+   - Super-uniform valid $p$-values (`IsValidPValue`) and their equivalence on probability spaces to the upper-tail coverage inequality $\mathbb{P}(P \ge \alpha) \ge 1 - \alpha$ for all $\alpha \ge 0$ (`isValidPValue_iff_forall_measureReal_ge`).
+   - First-order stochastic dominance chain (`rankPValue_fosd_chain`) for the normalized rank $p$-value of an exchangeable tuple in a measurable total preorder over the discrete uniform grid law on $\{1/n, \dots, 1\}$ (`uniformGridLaw`) and the continuous uniform law on $[0, 1]$ (`unitIntervalUniformLaw`), yielding validity of permutation and conformal rank $p$-values (`isValidPValue_rankPValue`, `isValidPValue_conformalRankPValue`).
+   - Leave-one-out deterministic full conformal prediction (`leaveOneOutVec`, `IsFirstNPermInvariant`, `detConformalScores`, `detConformalPValue`, `detConfidenceSet`) and marginal coverage $\ge 1 - \alpha$ (`measureReal_mem_detConfidenceSet_ge`).
+
+2. **Stochastic Non-Conformity Measures and Conditional Symmetry** (`ConditionalSymmetry.lean`):
+   - Coordinate-indexed stochastic score families $T = \{T_i : \mathcal{Z}^{N+1} \times \Omega \to \mathcal{S}\}_{i=1}^{N+1}$ (`StochasticScoreFamily`), leave-one-out joint score evaluation (`jointScoreAlg`), stochastic conformal $p$-values (`stochasticConformalPValue`), stochastic confidence sets (`stochasticConfidenceSet`), and universal conformal validity across exchangeable data laws (`IsConformalValid`).
+   - Permutation equivariance in joint distribution (`IsPermEquivariantInJointDist`), preservation of exchangeability (`isExchangeable_of_isPermEquivariantInJointDist`, `isExchangeable_prod_of_isPermEquivariantInJointDist`), and rank $p$-value validity (`isValidPValue_conformalRankPValue_of_isPermEquivariantInJointDist`).
+   - The five symmetry and independence classes: deterministic permutation invariance (`IsDetPermInvariant`), almost-sure permutation invariance (`IsASPermInvariant`), independence and permutation invariance in distribution (`IsIndepPermInvariantInDist`), conditional independence and permutation invariance in distribution (`IsCondIndepPermInvariantInDist`, characterized both via conditional expectations and via regular conditional distributions and `iCondIndepFun` on standard Borel spaces), and permutation invariance in marginal distribution (`IsPermInvariantInDist`), together with all inclusion implications ($\mathrm{DT} \subseteq \mathrm{AS} \cap \mathrm{I\&D}$ and $\mathrm{AS} \cup \mathrm{I\&D} \subseteq \mathrm{CI\&D} \subseteq \mathrm{D}$).
+   - Main validity theorem: `IsCondIndepPermInvariantInDist` implies permutation equivariance in joint distribution of `jointScoreAlg` (`IsCondIndepPermInvariantInDist.isPermEquivariantInJointDist_jointScoreAlg`), universal conformal validity (`IsCondIndepPermInvariantInDist.isConformalValid`), valid stochastic conformal $p$-values (`IsCondIndepPermInvariantInDist.isValidPValue_stochasticConformalPValue`), and marginal confidence-set coverage $\ge 1 - \alpha$ (`IsCondIndepPermInvariantInDist.measureReal_mem_stochasticConfidenceSet_ge`).
+   - Non-necessity of `IsCondIndepPermInvariantInDist` (`uniformPermScore`, `isConformalValid_uniformPermScore`, `not_isCondIndepPermInvariantInDist_uniformPermScore`).
+
+3. **Brownian Counterexample and Strict Hierarchy Separations** (`Counterexamples.lean`):
+   - Construction of two independent standard Brownian motions on $(\Omega, P_{\mathrm{alg}}) = ([0, 1]^2, \mathrm{volume})$ from standard Wiener measure on $C([0, 1], \mathbb{R})$ (`brownianPath₁`, `brownianPath₂`) and the unit-variance combination $B_t(\omega) + B'_{1 - t}(\omega)$ (`brownianUnitCombo`).
+   - Refutation of marginal distributional symmetry: `brownianTrainingAlg` and `brownianScoreFamily` satisfy `IsRandomizedAlgSymmetric` and `IsPermInvariantInDist` with $\mathcal{N}(0, 1)$ marginals, yet under i.i.d. $\mathrm{Unif}([0, 1]^2)$ data the conditional law of the conformal $p$-value is $\frac{1}{2}\delta_{1/3} + \frac{1}{2}\delta_1$ almost surely (`map_stochasticConformalPValue_brownianScoreFamily_one`) and $\mathbb{P}(P \le 1/3) = 1/2 > 1/3$ (`measureReal_brownianScoreFamily_le_one_third`), refuting `IsValidPValue` and `IsConformalValid` (alongside the two-seed counterexample `twoSeedScoreFamily`).
+   - Simultaneous strictness of every inclusion in the five-class hierarchy on $(\Omega, P_{\mathrm{alg}}) = ([0, 1]^2, \mathrm{volume})$, $\mathcal{Z} = \mathrm{Bool} \times [0, 1]$, and $\mathcal{S} = \mathbb{R}$ for all $N \ge 2$ (`exists_strict_separations_unitSquare`), including the piecewise random-seed score family in $(\mathrm{AS} \cap \mathrm{I\&D}) \setminus \mathrm{DT}$ (`piecewiseSeedScoreFamily`) and the shared-initialization plus per-fold stochastic regression residual in $\mathrm{CI\&D} \setminus (\mathrm{AS} \cup \mathrm{I\&D})$ (`sharedInitRegressionScore`, with marginal coverage verified in `coverage_sharedInitRegressionScore_iid_unitSquare`).
+
+## Section-to-Module Mapping
+
+| Paper Section (`arXiv:2606.28730`) | Module | Key Lean Declarations |
+|:--- |:--- |:--- |
+| Section 1 & Algorithm 1 (Deterministic full conformal prediction) | `Papers/arxiv_2606_28730/PermutationPValue.lean` | `MeasurableLE`, `leaveOneOutVec`, `IsFirstNPermInvariant`, `detConformalScores`, `detConformalPValue`, `detConfidenceSet`, `isValidPValue_detConformalPValue`, `measureReal_mem_detConfidenceSet_ge` |
+| Section 2 & Algorithm 2 (Stochastic non-conformity formulation & prior claims) | `Papers/arxiv_2606_28730/ConditionalSymmetry.lean` | `StochasticScoreFamily`, `jointScoreAlg`, `stochasticConformalPValue`, `stochasticConfidenceSet`, `IsConformalValid`, `IsRandomizedAlgSymmetric`, `scoreOfRandomizedAlg`, `IsPermInvariantInDist` |
+| Section 3 & Footnote 9 (Insufficiency of distributional permutation invariance) | `Papers/arxiv_2606_28730/Counterexamples.lean` | `brownianPath₁`, `brownianPath₂`, `brownianUnitCombo`, `brownianTrainingAlg`, `brownianScoreFamily`, `map_stochasticConformalPValue_brownianScoreFamily_one`, `measureReal_brownianScoreFamily_le_one_third`, `not_isValidPValue_brownianScoreFamily_unitSquare`, `not_isConformalValid_brownianScoreFamily`, `twoSeedScoreFamily` |
+| Section 4 (Sufficient conditions `DT`, `AS`, `I&D`) | `Papers/arxiv_2606_28730/ConditionalSymmetry.lean` | `IsDetPermInvariant`, `firstNSymmetrize`, `IsASPermInvariant`, `IsIndepPermInvariantInDist`, `IsDetPermInvariant.isConformalValid`, `IsASPermInvariant.isConformalValid`, `IsIndepPermInvariantInDist.isConformalValid` |
+| Section 5 & Figure 1 (`CI&D`, Theorem 1, hierarchy, non-necessity, shared-init model) | `Papers/arxiv_2606_28730/ConditionalSymmetry.lean`, `Papers/arxiv_2606_28730/Counterexamples.lean` | `CondSymmGiven`, `CondIndepLeaveOneOutGiven`, `IsCondIndepPermInvariantInDist`, `IsCondIndepPermInvariantInDist.isConformalValid`, `IsCondIndepPermInvariantInDist.measureReal_mem_stochasticConfidenceSet_ge`, `uniformPermScore`, `not_isCondIndepPermInvariantInDist_uniformPermScore`, `sharedInitRegressionScore`, `coverage_sharedInitRegressionScore_iid_unitSquare` |
+| Appendix A (Valid $p$-values & permutation rank test, Lemma 1 & Corollary 1) | `Papers/arxiv_2606_28730/PermutationPValue.lean` | `IsValidPValue`, `rankGeCount`, `rankPValueAt`, `rankPValue`, `conformalRankPValue`, `uniformGridLaw`, `unitIntervalUniformLaw`, `rankPValue_fosd_chain`, `isValidPValue_rankPValue`, `isValidPValue_conformalRankPValue` |
+| Appendix B & Appendix C (Joint permutation equivariance & main proof, Lemmas 2–3, Corollary 2) | `Papers/arxiv_2606_28730/ConditionalSymmetry.lean` | `IsPermEquivariantInJointDist`, `isExchangeable_of_isPermEquivariantInJointDist`, `isValidPValue_conformalRankPValue_of_isPermEquivariantInJointDist`, `IsASPermInvariant.ae_jointScoreAlg_comp_perm`, `IsCondIndepPermInvariantInDist.isPermEquivariantInJointDist_jointScoreAlg` |
+| Appendix D (Strict separation relationships on $[0, 1]^2$) | `Papers/arxiv_2606_28730/Counterexamples.lean` | `not_isCondIndepPermInvariantInDist_brownianScoreFamily`, `piecewiseSeedScoreFamily`, `isASPermInvariant_piecewiseSeedScoreFamily`, `isIndepPermInvariantInDist_piecewiseSeedScoreFamily`, `not_isDetPermInvariant_piecewiseSeedScoreFamily`, `exists_strict_separations_unitSquare` |

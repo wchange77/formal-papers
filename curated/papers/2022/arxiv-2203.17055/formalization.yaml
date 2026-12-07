@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2203.17055"
+  description: "Lean 4 formalization of \"Certified machine learning: A posteriori error estimation for physics-informed neural networks\" (arXiv:2203.17055)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Certified machine learning: A posteriori error estimation for physics-informed neural networks"
+    authors:
+      - "Birgit Hillebrecht"
+      - "Benjamin Unger"
+    id: "https://arxiv.org/abs/2203.17055"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2022
+    url: "https://arxiv.org/abs/2203.17055"
+    source_category: "arxiv"
+    arxiv: "2203.17055"
+    arxiv_version: "v1"
+    submitted_date: "2022-03-31"
+    updated_date: "2022-08-02"
+    doi: "10.1109/IJCNN55064.2022.9892569"
+    venue: "Proceedings of 2022 IEEE International Joint Conference on Neural Networks (IJCNN) (2022), 1-8"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "cs.NA"
+    - "math.NA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2506.03531"
+  description: "Lean 4 formalization of \"Conformal Mixed-Integer Constraint Learning with Feasibility Guarantees\" (arXiv:2506.03531)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Conformal Mixed-Integer Constraint Learning with Feasibility Guarantees"
+    authors:
+      - "Daniel Ovalle"
+      - "Lorenz T. Biegler"
+      - "Ignacio E. Grossmann"
+      - "Carl D. Laird"
+      - "Mateo Dulce Rubio"
+    id: "https://arxiv.org/abs/2506.03531"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2506.03531"
+    source_category: "arxiv"
+    arxiv: "2506.03531"
+    arxiv_version: "v1"
+    submitted_date: "2025-06-04"
+    updated_date: "2025-06-05"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

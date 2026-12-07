@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2404.06849"
+  description: "Lean 4 formalization of \"Higher Order Lipschitz Sandwich Theorems\" (arXiv:2404.06849)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Higher Order Lipschitz Sandwich Theorems"
+    authors:
+      - "Terry Lyons"
+      - "Andrew D. McLeod"
+    id: "https://arxiv.org/abs/2404.06849"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2024
+    url: "https://arxiv.org/abs/2404.06849"
+    source_category: "arxiv"
+    arxiv: "2404.06849"
+    arxiv_version: "v2"
+    submitted_date: "2024-04-10"
+    updated_date: "2025-02-20"
+
+classification:
+  arxiv:
+    - "math.CA"
+    - "cs.NA"
+    - "math.DG"
+    - "math.NA"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

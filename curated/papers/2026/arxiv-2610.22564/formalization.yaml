@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2610.22564"
+  description: "Lean 4 formalization of \"Deterministic Bounds on Accuracy and Stability of Metric-Space Regression and Classification\" (arXiv:2610.22564)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Deterministic Bounds on Accuracy and Stability of Metric-Space Regression and Classification"
+    authors:
+      - "Nina Maria Gottschling"
+      - "Jakob Gawlikowski"
+      - "Michele Caprio"
+    id: "https://arxiv.org/abs/2610.22564"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2610.22564"
+    source_category: "arxiv"
+    arxiv: "2610.22564"
+    arxiv_version: "v1"
+    submitted_date: "2026-10-15"
+    updated_date: "2026-10-19"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

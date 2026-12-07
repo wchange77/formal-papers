@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2511.15273"
+  description: "Lean 4 formalization of \"RLS Framework with Segmentation of the Forgetting Profile and Low Rank Updates\" (arXiv:2511.15273)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "RLS Framework with Segmentation of the Forgetting Profile and Low Rank Updates"
+    authors:
+      - "Alexander Stotsky"
+    id: "https://arxiv.org/abs/2511.15273"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2511.15273"
+    source_category: "arxiv"
+    arxiv: "2511.15273"
+    arxiv_version: "v2"
+    submitted_date: "2025-11-19"
+    updated_date: "2025-11-20"
+    doi: "10.5120/ijca2025925940"
+
+classification:
+  arxiv:
+    - "math.OC"
+    - "cs.IT"
+    - "cs.NA"
+    - "math.DS"
+    - "math.IT"
+    - "math.NA"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "Three formalization clarifications/repairs relative to the source preprint: (1) the paper's drop condition λ^(m+1) < β^p permits λ^m = β^p, at which the middle signature entry sign(λ^m - β^p) and corresponding column of Q_k vanish, making the capacitance matrix S_k singular even when every batch information matrix A_s is positive definite (rlsCapMatrix_singular_at_drop_boundary_posDef); the formalization adds λ^m ≠ β^p (or strengthens to λ^m < β^p, which implies λ^(m+1) < β^p for 0 < λ < 1); (2) for p ≥ 1, the formalization makes explicit the hypothesis p = 0 ∨ β ≠ λ so that the signature entries sign(β - λ) in columns 1..p of D are nonzero and D^2 = I; and (3) the formalization makes explicit the implicit β^(c-1) scaling in columns 1..p of Q_k and y_tilde_k for p ≥ 2 (elided by \\cdots in Eq. (6), where p = 1 has β^0 = 1) and establishes the sharp window-length boundary w ≥ p + 1 with counterexample at w ≤ p."
+
+review:
+  status: "agent-reviewed"

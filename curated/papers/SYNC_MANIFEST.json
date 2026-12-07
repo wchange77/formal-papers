@@ -10,7 +10,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 304307
+      "bytes": 304307,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2610.08231": {
       "year": 2026,
@@ -22,7 +26,11 @@
       "primary_category": "cs.AI",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 300911
+      "bytes": 300911,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2606.26002": {
       "year": 2026,
@@ -34,7 +42,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 167206
+      "bytes": 167206,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2606.23645": {
       "year": 2026,
@@ -94,7 +106,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 198682
+      "bytes": 198682,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2606.03754": {
       "year": 2026,
@@ -245,6 +261,7 @@
       "bytes": 386622,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -258,7 +275,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 20,
-      "bytes": 1092889
+      "bytes": 1092889,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2606.18486": {
       "year": 2026,
@@ -294,7 +315,11 @@
       "primary_category": "stat.ML",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 277929
+      "bytes": 277929,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2603.07831": {
       "year": 2026,
@@ -422,7 +447,11 @@
       "primary_category": "math.NA",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 140467
+      "bytes": 140467,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2609.21053": {
       "year": 2026,
@@ -434,7 +463,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 507306
+      "bytes": 507306,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2605.23210": {
       "year": 2026,
@@ -641,6 +674,7 @@
       "bytes": 435637,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -733,6 +767,7 @@
       "bytes": 407719,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -881,6 +916,7 @@
       "bytes": 365132,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -918,7 +954,11 @@
       "primary_category": "eess.SP",
       "synced_date": "2026-12-07",
       "files": 18,
-      "bytes": 466849
+      "bytes": 466849,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2502.15539": {
       "year": 2025,
@@ -989,6 +1029,7 @@
       "bytes": 434845,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1038,7 +1079,11 @@
       "primary_category": "eess.IV",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 390569
+      "bytes": 390569,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2501.12243": {
       "year": 2025,
@@ -1126,7 +1171,11 @@
       "primary_category": "math.SP",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 501313
+      "bytes": 501313,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2504.00492": {
       "year": 2025,
@@ -1150,7 +1199,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 457392
+      "bytes": 457392,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2408.16167": {
       "year": 2024,
@@ -1214,7 +1267,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 482434
+      "bytes": 482434,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2406.00571": {
       "year": 2024,
@@ -1238,7 +1295,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 373984
+      "bytes": 373984,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2408.12691": {
       "year": 2024,
@@ -1262,7 +1323,11 @@
       "primary_category": "cs.CG",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 431279
+      "bytes": 431279,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2409.09525": {
       "year": 2024,
@@ -1301,6 +1366,7 @@
       "bytes": 406863,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1326,7 +1392,11 @@
       "primary_category": "physics.data-an",
       "synced_date": "2026-12-07",
       "files": 17,
-      "bytes": 626674
+      "bytes": 626674,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2407.18665": {
       "year": 2024,
@@ -1401,6 +1471,7 @@
       "bytes": 515243,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1426,7 +1497,11 @@
       "primary_category": "eess.IV",
       "synced_date": "2026-12-07",
       "files": 13,
-      "bytes": 418570
+      "bytes": 418570,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2412.11059": {
       "year": 2024,
@@ -1486,7 +1561,11 @@
       "primary_category": "eess.SY",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 503580
+      "bytes": 503580,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2406.04068": {
       "year": 2024,
@@ -1541,6 +1620,7 @@
       "bytes": 258813,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1557,6 +1637,7 @@
       "bytes": 693441,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1582,7 +1663,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 268184
+      "bytes": 268184,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2408.02777": {
       "year": 2024,
@@ -1618,7 +1703,11 @@
       "primary_category": "stat.ML",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 336402
+      "bytes": 336402,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2404.00146": {
       "year": 2024,
@@ -1645,6 +1734,7 @@
       "bytes": 616698,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1686,7 +1776,11 @@
       "primary_category": "eess.SP",
       "synced_date": "2026-12-07",
       "files": 16,
-      "bytes": 303809
+      "bytes": 303809,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2307.00949": {
       "year": 2023,
@@ -1713,6 +1807,7 @@
       "bytes": 476733,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1802,7 +1897,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 230244
+      "bytes": 230244,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2301.07566": {
       "year": 2023,
@@ -1854,7 +1953,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 172299
+      "bytes": 172299,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2204.01970": {
       "year": 2022,
@@ -1897,6 +2000,7 @@
       "bytes": 235818,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -1910,7 +2014,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 11,
-      "bytes": 246880
+      "bytes": 246880,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2207.03384": {
       "year": 2022,
@@ -1922,7 +2030,11 @@
       "primary_category": "math",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 213012
+      "bytes": 213012,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2208.05263": {
       "year": 2022,
@@ -1982,7 +2094,11 @@
       "primary_category": "eess.SY",
       "synced_date": "2026-12-07",
       "files": 14,
-      "bytes": 373155
+      "bytes": 373155,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2203.04940": {
       "year": 2022,
@@ -2034,7 +2150,11 @@
       "primary_category": "cs.CV",
       "synced_date": "2026-12-07",
       "files": 9,
-      "bytes": 229233
+      "bytes": 229233,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2206.10452": {
       "year": 2022,
@@ -2078,7 +2198,11 @@
       "primary_category": "stat.ME",
       "synced_date": "2026-12-07",
       "files": 15,
-      "bytes": 464014
+      "bytes": 464014,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2204.07518": {
       "year": 2022,
@@ -2130,7 +2254,11 @@
       "primary_category": "cs.CV",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 168730
+      "bytes": 168730,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2208.10234": {
       "year": 2022,
@@ -2178,7 +2306,11 @@
       "primary_category": "cs.RO",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 255954
+      "bytes": 255954,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2110.09541": {
       "year": 2021,
@@ -2190,7 +2322,11 @@
       "primary_category": "eess.SP",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 122785
+      "bytes": 122785,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2106.07795": {
       "year": 2021,
@@ -2202,7 +2338,11 @@
       "primary_category": "math.OC",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 411289
+      "bytes": 411289,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2101.04589": {
       "year": 2021,
@@ -2238,7 +2378,11 @@
       "primary_category": "cs.IT",
       "synced_date": "2026-12-07",
       "files": 12,
-      "bytes": 437402
+      "bytes": 437402,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2112.04905": {
       "year": 2021,
@@ -2250,7 +2394,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 10,
-      "bytes": 223634
+      "bytes": 223634,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2101.00757": {
       "year": 2021,
@@ -2265,6 +2413,7 @@
       "bytes": 195828,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2326,7 +2475,11 @@
       "primary_category": "cs.CV",
       "synced_date": "2026-12-07",
       "files": 17,
-      "bytes": 732599
+      "bytes": 732599,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2112.08121": {
       "year": 2021,
@@ -2369,6 +2522,7 @@
       "bytes": 340100,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2397,6 +2551,7 @@
       "bytes": 324981,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2525,6 +2680,7 @@
       "bytes": 231281,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2550,7 +2706,11 @@
       "primary_category": "cs.LG",
       "synced_date": "2026-12-07",
       "files": 17,
-      "bytes": 647286
+      "bytes": 647286,
+      "suites": [
+        "golf_vision_physics",
+        "xr_glasses"
+      ]
     },
     "arxiv-2003.06029": {
       "year": 2020,
@@ -2565,6 +2725,7 @@
       "bytes": 166277,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2617,6 +2778,7 @@
       "bytes": 246103,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2657,6 +2819,7 @@
       "bytes": 194904,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -2749,6 +2912,7 @@
       "bytes": 1157974,
       "suites": [
         "bridge_cast",
+        "golf_vision_physics",
         "xr_glasses"
       ]
     },
@@ -3899,7 +4063,8 @@
       "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
       "track": "sys_sched",
       "suites": [
-        "bridge_cast"
+        "bridge_cast",
+        "golf_vision_physics"
       ],
       "p_core": 0.5013,
       "primary_category": "cs.LG",
@@ -4214,7 +4379,8 @@
       "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
       "track": "formal_verify",
       "suites": [
-        "bridge_cast"
+        "bridge_cast",
+        "golf_vision_physics"
       ],
       "p_core": 0.3621,
       "primary_category": "cs.SC",
@@ -4529,7 +4695,8 @@
       "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
       "track": "pose_sync",
       "suites": [
-        "bridge_cast"
+        "bridge_cast",
+        "golf_vision_physics"
       ],
       "p_core": 0.4263,
       "primary_category": "math.OC",
@@ -4784,7 +4951,8 @@
       "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
       "track": "sys_sched",
       "suites": [
-        "bridge_cast"
+        "bridge_cast",
+        "golf_vision_physics"
       ],
       "p_core": 0.3516,
       "primary_category": "stat.ME",
@@ -6014,7 +6182,8 @@
       "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
       "track": "pose_sync",
       "suites": [
-        "bridge_cast"
+        "bridge_cast",
+        "golf_vision_physics"
       ],
       "p_core": 0.3581,
       "primary_category": "math.NA",
@@ -6471,6 +6640,2571 @@
       "synced_date": "2026-12-07",
       "files": 11,
       "bytes": 251858
+    },
+    "arxiv-2609.25545": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.25545/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.6586,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 576845
+    },
+    "arxiv-2606.18199": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.18199/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.6585,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 607590
+    },
+    "arxiv-2606.28730": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.28730/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.65,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 277816
+    },
+    "arxiv-2603.08158": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.08158/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.6129,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 381316
+    },
+    "arxiv-2602.10018": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.10018/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5924,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 500798
+    },
+    "arxiv-2603.26671": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.26671/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5677,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 176837
+    },
+    "arxiv-2604.11584": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.11584/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5421,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 890646
+    },
+    "arxiv-2610.00738": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.00738/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5189,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 232229
+    },
+    "arxiv-2604.17578": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.17578/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5117,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 720877
+    },
+    "arxiv-2607.02206": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.02206/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4868,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 761532
+    },
+    "arxiv-2608.17123": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.17123/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4868,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 283507
+    },
+    "arxiv-2609.12327": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.12327/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4782,
+      "primary_category": "cs.AI",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 132647
+    },
+    "arxiv-2609.11524": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.11524/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4693,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 384259
+    },
+    "arxiv-2605.04232": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.04232/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4594,
+      "primary_category": "cs.LO",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 534312
+    },
+    "arxiv-2602.01176": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.01176/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.433,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 206979
+    },
+    "arxiv-2608.29908": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.29908/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4296,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 587521
+    },
+    "arxiv-2607.21975": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.21975/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4126,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 424779
+    },
+    "arxiv-2609.25388": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.25388/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4033,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 494300
+    },
+    "arxiv-2605.01796": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.01796/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4028,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 252876
+    },
+    "arxiv-2609.30819": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2609.30819/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4024,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 366340
+    },
+    "arxiv-2607.26552": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.26552/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3922,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 389421
+    },
+    "arxiv-2606.10458": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.10458/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3846,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 179836
+    },
+    "arxiv-2605.06479": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2605.06479/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3734,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 19,
+      "bytes": 686882
+    },
+    "arxiv-2604.26933": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.26933/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3445,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 399974
+    },
+    "arxiv-2608.13825": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.13825/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3374,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 23,
+      "bytes": 1172388
+    },
+    "arxiv-2606.07153": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.07153/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.336,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 204058
+    },
+    "arxiv-2604.15398": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.15398/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3339,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 24,
+      "bytes": 801170
+    },
+    "arxiv-2603.06431": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.06431/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3334,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 588425
+    },
+    "arxiv-2606.11650": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.11650/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3277,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 383453
+    },
+    "arxiv-2608.18804": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.18804/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3195,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 25,
+      "bytes": 1017611
+    },
+    "arxiv-2603.09076": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.09076/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3175,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 742877
+    },
+    "arxiv-2610.10819": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.10819/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3118,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 261339
+    },
+    "arxiv-2601.16830": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2601.16830/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3113,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 120335
+    },
+    "arxiv-2607.10858": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.10858/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.31,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 89470
+    },
+    "arxiv-2602.18593": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2602.18593/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3072,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 405742
+    },
+    "arxiv-2610.33516": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.33516/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3067,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 715621
+    },
+    "arxiv-2603.03082": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2603.03082/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3057,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 772779
+    },
+    "arxiv-2610.11960": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.11960/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3035,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 305393
+    },
+    "arxiv-2606.30230": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2606.30230/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3034,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 494885
+    },
+    "arxiv-2608.05839": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2608.05839/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3012,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 484786
+    },
+    "arxiv-2604.23619": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2604.23619/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2882,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 544848
+    },
+    "arxiv-2607.01203": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2607.01203/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2857,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 522300
+    },
+    "arxiv-2610.34493": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.34493/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2845,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 598035
+    },
+    "arxiv-2610.02963": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.02963/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2821,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 299747
+    },
+    "arxiv-2610.22564": {
+      "year": 2026,
+      "repo_name": "formal-papers-2026",
+      "repo_subdir": "arxiv/2610.22564/",
+      "upstream_commit": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2813,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 357582
+    },
+    "arxiv-2512.15383": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.15383/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.599,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 355945
+    },
+    "arxiv-2510.13003": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.13003/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5929,
+      "primary_category": "cs.CL",
+      "synced_date": "2026-12-07",
+      "files": 8,
+      "bytes": 75314
+    },
+    "arxiv-2504.00323": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2504.00323/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5364,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 176299
+    },
+    "arxiv-2511.02103": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2511.02103/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5291,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 395584
+    },
+    "arxiv-2508.00183": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.00183/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5283,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 353668
+    },
+    "arxiv-2512.22053": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.22053/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5249,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 697272
+    },
+    "arxiv-2505.21289": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.21289/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5167,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 324691
+    },
+    "arxiv-2508.01418": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.01418/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5156,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 238369
+    },
+    "arxiv-2508.03820": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.03820/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4588,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 858874
+    },
+    "arxiv-2502.09145": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2502.09145/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4344,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 617139
+    },
+    "arxiv-2507.14474": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2507.14474/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4229,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 558476
+    },
+    "arxiv-2505.14214": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.14214/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4214,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 575201
+    },
+    "arxiv-2511.15273": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2511.15273/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4072,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 347144
+    },
+    "arxiv-2509.17886": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2509.17886/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "monocular_3d_geom",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3903,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 583904
+    },
+    "arxiv-2510.11082": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.11082/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3728,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 489571
+    },
+    "arxiv-2510.01729": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.01729/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3681,
+      "primary_category": "cs.DS",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 603827
+    },
+    "arxiv-2504.11360": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2504.11360/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3676,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 584140
+    },
+    "arxiv-2506.11379": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.11379/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3663,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 346928
+    },
+    "arxiv-2501.01583": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2501.01583/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3608,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 441697
+    },
+    "arxiv-2508.02882": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.02882/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3603,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 574323
+    },
+    "arxiv-2503.23912": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.23912/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3591,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 519373
+    },
+    "arxiv-2509.11541": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2509.11541/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3471,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 262221
+    },
+    "arxiv-2503.21078": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.21078/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3364,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 19,
+      "bytes": 492174
+    },
+    "arxiv-2505.21546": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.21546/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3325,
+      "primary_category": "eess.IV",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 380793
+    },
+    "arxiv-2510.07867": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.07867/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3322,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 656442
+    },
+    "arxiv-2506.03133": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.03133/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3317,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 413460
+    },
+    "arxiv-2512.10325": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2512.10325/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3139,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 97485
+    },
+    "arxiv-2510.20537": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.20537/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3125,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 378662
+    },
+    "arxiv-2511.12803": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2511.12803/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.304,
+      "primary_category": "math.IT",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 426031
+    },
+    "arxiv-2510.10690": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.10690/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3028,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 590228
+    },
+    "arxiv-2510.21691": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.21691/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3018,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 742953
+    },
+    "arxiv-2503.05752": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.05752/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3012,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 336839
+    },
+    "arxiv-2506.03531": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2506.03531/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3002,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 265085
+    },
+    "arxiv-2505.12003": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2505.12003/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2986,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 360895
+    },
+    "arxiv-2502.09898": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2502.09898/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2985,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 264017
+    },
+    "arxiv-2511.14925": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2511.14925/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2967,
+      "primary_category": "physics.comp-ph",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 263211
+    },
+    "arxiv-2508.11911": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.11911/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2951,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 517160
+    },
+    "arxiv-2510.06684": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2510.06684/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2948,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 227947
+    },
+    "arxiv-2503.02856": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.02856/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2898,
+      "primary_category": "math.CA",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 264972
+    },
+    "arxiv-2508.05921": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2508.05921/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2872,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 290289
+    },
+    "arxiv-2509.18760": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2509.18760/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2864,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 538998
+    },
+    "arxiv-2503.12295": {
+      "year": 2025,
+      "repo_name": "formal-papers-2025",
+      "repo_subdir": "arxiv/2503.12295/",
+      "upstream_commit": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2815,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 980729
+    },
+    "arxiv-2410.05263": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.05263/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.6988,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 140545
+    },
+    "arxiv-2403.12295": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.12295/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5787,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 1009774
+    },
+    "arxiv-2410.03955": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.03955/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5468,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 26,
+      "bytes": 933699
+    },
+    "arxiv-2403.19082": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2403.19082/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5426,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 123194
+    },
+    "arxiv-2405.10302": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.10302/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5353,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 533923
+    },
+    "arxiv-2404.19059": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2404.19059/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5198,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 379517
+    },
+    "arxiv-2412.09250": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2412.09250/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5122,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 283915
+    },
+    "arxiv-2407.03458": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.03458/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5091,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 243086
+    },
+    "arxiv-2405.08771": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.08771/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5079,
+      "primary_category": "math.DS",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 354079
+    },
+    "arxiv-2409.11053": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.11053/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4553,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 814236
+    },
+    "arxiv-2401.02300": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2401.02300/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4489,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 595633
+    },
+    "arxiv-2407.11685": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.11685/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4448,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 81946
+    },
+    "arxiv-2410.18262": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.18262/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4259,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 183199
+    },
+    "arxiv-2407.01785": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.01785/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4182,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 472055
+    },
+    "arxiv-2407.00294": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.00294/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3799,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 427030
+    },
+    "arxiv-2411.09655": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.09655/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3678,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 577902
+    },
+    "arxiv-2410.05567": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.05567/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3557,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 845286
+    },
+    "arxiv-2406.03694": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2406.03694/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "monocular_3d_geom",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3479,
+      "primary_category": "cs.CV",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 411319
+    },
+    "arxiv-2409.09810": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.09810/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3331,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 26,
+      "bytes": 1205312
+    },
+    "arxiv-2409.20369": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.20369/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3287,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 261104
+    },
+    "arxiv-2406.15623": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2406.15623/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3223,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 195812
+    },
+    "arxiv-2409.08756": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.08756/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.319,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 263422
+    },
+    "arxiv-2404.06849": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2404.06849/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3176,
+      "primary_category": "math.CA",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 588490
+    },
+    "arxiv-2410.10420": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.10420/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3169,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 443360
+    },
+    "arxiv-2407.14993": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2407.14993/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3162,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 27,
+      "bytes": 1302498
+    },
+    "arxiv-2406.04731": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2406.04731/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.316,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 785053
+    },
+    "arxiv-2401.11593": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2401.11593/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3031,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 189988
+    },
+    "arxiv-2402.01489": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2402.01489/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2994,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 479476
+    },
+    "arxiv-2409.07062": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2409.07062/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2985,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 201414
+    },
+    "arxiv-2411.12127": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2411.12127/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2953,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 262582
+    },
+    "arxiv-2410.06074": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2410.06074/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2918,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 411056
+    },
+    "arxiv-2405.13220": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2405.13220/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2909,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 324184
+    },
+    "arxiv-2406.05846": {
+      "year": 2024,
+      "repo_name": "formal-papers-2024",
+      "repo_subdir": "arxiv/2406.05846/",
+      "upstream_commit": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2885,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 324152
+    },
+    "arxiv-2312.13257": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2312.13257/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5815,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 23,
+      "bytes": 857157
+    },
+    "arxiv-2307.09291": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2307.09291/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5314,
+      "primary_category": "stat.ME",
+      "synced_date": "2026-12-07",
+      "files": 33,
+      "bytes": 1737022
+    },
+    "arxiv-2302.07869": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2302.07869/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.529,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 694179
+    },
+    "arxiv-2305.06101": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.06101/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4666,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 415302
+    },
+    "arxiv-2307.00548": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2307.00548/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4303,
+      "primary_category": "eess.SP",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 165096
+    },
+    "arxiv-2302.02882": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2302.02882/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3923,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 488361
+    },
+    "arxiv-2309.05075": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2309.05075/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3779,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 9,
+      "bytes": 211720
+    },
+    "arxiv-2304.06193": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2304.06193/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.377,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 362419
+    },
+    "arxiv-2310.19758": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.19758/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3609,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 344263
+    },
+    "arxiv-2310.04998": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2310.04998/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3226,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 569016
+    },
+    "arxiv-2306.03786": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2306.03786/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3196,
+      "primary_category": "cs.CE",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 623101
+    },
+    "arxiv-2305.10157": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.10157/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3154,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 21,
+      "bytes": 847284
+    },
+    "arxiv-2305.19774": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.19774/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "monocular_3d_geom",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3154,
+      "primary_category": "cs.CV",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 277738
+    },
+    "arxiv-2309.04742": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2309.04742/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.313,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 780333
+    },
+    "arxiv-2309.04428": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2309.04428/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3054,
+      "primary_category": "math.PR",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 382690
+    },
+    "arxiv-2312.05833": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2312.05833/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2991,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 354019
+    },
+    "arxiv-2311.00874": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2311.00874/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2955,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 550841
+    },
+    "arxiv-2303.10293": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2303.10293/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2906,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 19,
+      "bytes": 680115
+    },
+    "arxiv-2303.11021": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2303.11021/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.29,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 334712
+    },
+    "arxiv-2305.19448": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2305.19448/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2886,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 22,
+      "bytes": 936752
+    },
+    "arxiv-2311.00902": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2311.00902/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2878,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 579605
+    },
+    "arxiv-2301.13146": {
+      "year": 2023,
+      "repo_name": "formal-papers-2023",
+      "repo_subdir": "arxiv/2301.13146/",
+      "upstream_commit": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2872,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 340904
+    },
+    "arxiv-2209.15145": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2209.15145/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "conformal_selective",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.6454,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 16,
+      "bytes": 602416
+    },
+    "arxiv-2211.10020": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2211.10020/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.5354,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 344801
+    },
+    "arxiv-2205.04203": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2205.04203/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4003,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 543694
+    },
+    "arxiv-2209.15533": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2209.15533/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3752,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 172255
+    },
+    "arxiv-2203.17055": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2203.17055/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3532,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 144564
+    },
+    "arxiv-2201.07327": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2201.07327/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.344,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 554605
+    },
+    "arxiv-2210.09979": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2210.09979/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2914,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 255720
+    },
+    "arxiv-2205.09588": {
+      "year": 2022,
+      "repo_name": "formal-papers-2022",
+      "repo_subdir": "arxiv/2205.09588/",
+      "upstream_commit": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2818,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 667680
+    },
+    "arxiv-2103.05660": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2103.05660/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.6064,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 18,
+      "bytes": 870395
+    },
+    "arxiv-2102.10327": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2102.10327/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.557,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 314281
+    },
+    "arxiv-2105.10929": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2105.10929/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4564,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 501371
+    },
+    "arxiv-2106.10759": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2106.10759/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4332,
+      "primary_category": "cs.LG",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 596689
+    },
+    "arxiv-2112.13721": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2112.13721/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4292,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 20,
+      "bytes": 684549
+    },
+    "arxiv-2106.16078": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2106.16078/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4171,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 27,
+      "bytes": 1226484
+    },
+    "arxiv-2105.05668": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2105.05668/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3799,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 15,
+      "bytes": 437482
+    },
+    "arxiv-2109.11414": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2109.11414/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3394,
+      "primary_category": "cs.IT",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 546029
+    },
+    "arxiv-2105.10641": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2105.10641/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3083,
+      "primary_category": "eess.SY",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 322426
+    },
+    "arxiv-2106.04786": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2106.04786/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "continual_distill",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2902,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 23,
+      "bytes": 531337
+    },
+    "arxiv-2104.12118": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2104.12118/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2879,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 230641
+    },
+    "arxiv-2101.03583": {
+      "year": 2021,
+      "repo_name": "formal-papers-2021",
+      "repo_subdir": "arxiv/2101.03583/",
+      "upstream_commit": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2872,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 292516
+    },
+    "arxiv-2002.01871": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2002.01871/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4192,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 165130
+    },
+    "arxiv-2004.11960": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2004.11960/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "edge_quant_ctrl",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3773,
+      "primary_category": "cs.PL",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 236606
+    },
+    "arxiv-2009.04142": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2009.04142/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3593,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 10,
+      "bytes": 172000
+    },
+    "arxiv-2003.07334": {
+      "year": 2020,
+      "repo_name": "formal-papers-2020",
+      "repo_subdir": "arxiv/2003.07334/",
+      "upstream_commit": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.329,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 230454
+    },
+    "arxiv-1908.01027": {
+      "year": 2019,
+      "repo_name": "formal-papers-2019",
+      "repo_subdir": "arxiv/1908.01027/",
+      "upstream_commit": "9274a67ceb38922703dd3db367e7e84302c83026",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.2898,
+      "primary_category": "math.NA",
+      "synced_date": "2026-12-07",
+      "files": 13,
+      "bytes": 502320
+    },
+    "arxiv-1806.06438": {
+      "year": 2018,
+      "repo_name": "formal-papers-2018",
+      "repo_subdir": "arxiv/1806.06438/",
+      "upstream_commit": "f049b067bc61c28892c6aa83ca78c45e88ed4389",
+      "track": "tiny_obj_inv",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3497,
+      "primary_category": "stat.ML",
+      "synced_date": "2026-12-07",
+      "files": 11,
+      "bytes": 388664
+    },
+    "arxiv-1803.08386": {
+      "year": 2018,
+      "repo_name": "formal-papers-2018",
+      "repo_subdir": "arxiv/1803.08386/",
+      "upstream_commit": "f049b067bc61c28892c6aa83ca78c45e88ed4389",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3376,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 17,
+      "bytes": 571257
+    },
+    "arxiv-1711.11220": {
+      "year": 2017,
+      "repo_name": "formal-papers-2017",
+      "repo_subdir": "arxiv/1711.11220/",
+      "upstream_commit": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.4855,
+      "primary_category": "math.ST",
+      "synced_date": "2026-12-07",
+      "files": 12,
+      "bytes": 335903
+    },
+    "arxiv-1008.1916": {
+      "year": 2010,
+      "repo_name": "formal-papers-2010",
+      "repo_subdir": "arxiv/1008.1916/",
+      "upstream_commit": "fce07941ab404b8455757e9f1cc73bd5e43565b3",
+      "track": "robust_ode_ballistics",
+      "suites": [
+        "golf_vision_physics"
+      ],
+      "p_core": 0.3218,
+      "primary_category": "math.OC",
+      "synced_date": "2026-12-07",
+      "files": 14,
+      "bytes": 445527
     }
   },
   "runs": [
@@ -6489,6 +9223,15 @@
       "already_present": 52,
       "total_synced": 460,
       "missing_upstream": 1
+    },
+    {
+      "suite": "golf_vision_physics",
+      "date": "2026-12-07",
+      "at_utc": "2026-12-07T11:52:32Z",
+      "synced_now": 171,
+      "already_present": 61,
+      "total_synced": 631,
+      "missing_upstream": 2
     }
   ],
   "missing_upstream": [
@@ -6503,6 +9246,20 @@
       "repo": "formal-papers-2022",
       "subdir": "arxiv/2212.11593",
       "suite": "bridge_cast",
+      "error": "missing in HEAD"
+    },
+    {
+      "slug": "arxiv-2505.07183",
+      "repo": "formal-papers-2025",
+      "subdir": "arxiv/2505.07183",
+      "suite": "golf_vision_physics",
+      "error": "missing in HEAD"
+    },
+    {
+      "slug": "arxiv-2212.11593",
+      "repo": "formal-papers-2022",
+      "subdir": "arxiv/2212.11593",
+      "suite": "golf_vision_physics",
       "error": "missing in HEAD"
     }
   ]

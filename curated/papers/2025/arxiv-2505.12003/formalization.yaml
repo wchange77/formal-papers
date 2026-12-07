@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2505.12003"
+  description: "Lean 4 formalization of \"Approximation theory for 1-Lipschitz ResNets\" (arXiv:2505.12003)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Approximation theory for 1-Lipschitz ResNets"
+    authors:
+      - "Davide Murari"
+      - "Takashi Furuya"
+      - "Carola-Bibiane Schönlieb"
+    id: "https://arxiv.org/abs/2505.12003"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2505.12003"
+    source_category: "arxiv"
+    arxiv: "2505.12003"
+    arxiv_version: "v2"
+    submitted_date: "2025-10-10"
+    updated_date: "2025-10-14"
+    note: "source_tarball_sha256=e01b14c5a432aa7372c45a7a626a2db9be13e78152bc8a388518572b88398ccc"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "cs.NA"
+    - "math.NA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md"
+
+review:
+  status: "agent-reviewed"

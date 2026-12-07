@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2510.20537"
+  description: "Lean 4 formalization of \"Path-Based Conditions for the Identifiability of Non-additive Nonlinear Networks with Full Measurements\" (arXiv:2510.20537)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Path-Based Conditions for the Identifiability of Non-additive Nonlinear Networks with Full Measurements"
+    authors:
+      - "Renato Vizuete"
+      - "Julien M. Hendrickx"
+    id: "https://arxiv.org/abs/2510.20537"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2510.20537"
+    source_category: "arxiv"
+    arxiv: "2510.20537"
+    arxiv_version: "v1"
+    venue: "arXiv math.OC (2025)"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

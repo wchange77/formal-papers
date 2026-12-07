@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2109.11414"
+  description: "Lean 4 formalization of \"Blind super-resolution of point sources via fast iterative hard thresholding\" (arXiv:2109.11414)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Blind super-resolution of point sources via fast iterative hard thresholding"
+    authors:
+      - "Zengying Zhu"
+      - "Jinchi Chen"
+      - "Weiguo Gao"
+    id: "https://arxiv.org/abs/2109.11414"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2021
+    url: "https://arxiv.org/abs/2109.11414"
+    source_category: "arxiv"
+    arxiv: "2109.11414"
+    arxiv_version: "v3"
+    submitted_date: "2021-09-23"
+    updated_date: "2022-01-25"
+    note: "source_tarball_sha256=100f6e39723f2f1e136e25b22cbfddb2daa3482a18d8683eb5b1bef54c8d2f32"
+
+classification:
+  arxiv:
+    - "cs.IT"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

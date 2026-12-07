@@ -1,0 +1,51 @@
+{
+  "suite": "golf_vision_physics",
+  "snapshot_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T11:54:30Z",
+  "upstream_manifest": {
+    "built_at": "2026-12-06T09:29:09Z",
+    "pinned_tag": "v4.36.0",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "total_catalog_papers": 24205
+  },
+  "scorer": "Karpo Decision 4B (ubuntu Qwen3.5-4B)",
+  "core_threshold": 0.28,
+  "candidate_pool_size": 3545,
+  "counts": {
+    "core": 234,
+    "support": 1348,
+    "total_selected": 1582,
+    "irrelevant_in_pool": 1963,
+    "synced_core_source_dirs_in_suite": 232,
+    "total_synced_source_dirs_shared": 631,
+    "delta_new_core": 234,
+    "delta_new_support": 1348
+  },
+  "by_track": {
+    "tiny_obj_inv": {
+      "core": 16,
+      "support": 18
+    },
+    "continual_distill": {
+      "core": 16,
+      "support": 280
+    },
+    "robust_ode_ballistics": {
+      "core": 99,
+      "support": 708
+    },
+    "monocular_3d_geom": {
+      "core": 15,
+      "support": 80
+    },
+    "conformal_selective": {
+      "core": 30,
+      "support": 61
+    },
+    "edge_quant_ctrl": {
+      "core": 58,
+      "support": 201
+    }
+  },
+  "previous_snapshot": null
+}
