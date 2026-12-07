@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2603.09735"
+  description: "Lean 4 formalization of \"Distributed Multichannel Wiener Filtering for Wireless Acoustic Sensor Networks\" (arXiv:2603.09735v2)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Distributed Multichannel Wiener Filtering for Wireless Acoustic Sensor Networks"
+    authors:
+      - "Paul Didier"
+      - "Toon van Waterschoot"
+      - "Simon Doclo"
+      - "Jörg Bitzer"
+      - "Pourya Behmandpoor"
+      - "Henri Gode"
+      - "Marc Moonen"
+    id: "https://arxiv.org/abs/2603.09735"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC0-1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2603.09735"
+    source_category: "arxiv"
+    arxiv: "2603.09735"
+    arxiv_version: "v2"
+    submitted_date: "2026-04-13"
+    updated_date: "2026-04-15"
+    note: "source_tarball_sha256=7fd7f9c6e55cd77ec6bd46d67f88eafd967576f0a402320135b44d04104a5463"
+
+classification:
+  arxiv:
+    - "eess.AS"
+    - "cs.IT"
+    - "eess.SP"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (## Formalization Notes)"
+
+review:
+  status: "agent-reviewed"

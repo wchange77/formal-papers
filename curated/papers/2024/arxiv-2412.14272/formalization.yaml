@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2412.14272"
+  description: "Lean 4 formalization of \"Split Learning in Computer Vision for Semantic Segmentation Delay Minimization\" (arXiv:2412.14272)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Split Learning in Computer Vision for Semantic Segmentation Delay Minimization"
+    authors:
+      - "Nikos G. Evgenidis"
+      - "Nikos A. Mitsiou"
+      - "Sotiris A. Tegos"
+      - "Panagiotis D. Diamantoulakis"
+      - "George K. Karagiannidis"
+    id: "https://arxiv.org/abs/2412.14272"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2024
+    url: "https://arxiv.org/abs/2412.14272"
+    source_category: "arxiv"
+    arxiv: "2412.14272"
+    arxiv_version: "v1"
+    submitted_date: "2024-12-18"
+
+classification:
+  arxiv:
+    - "cs.CV"
+    - "cs.AI"
+    - "cs.DC"
+    - "cs.IT"
+    - "cs.LG"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

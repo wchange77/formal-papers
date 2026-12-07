@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Papers/arxiv_2409_00037"
+  description: "Lean 4 formalization of \"Methods based on Radon transform for non-affine deformable image registration of noisy images\" (arXiv:2409.00037)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Methods based on Radon transform for non-affine deformable image registration of noisy images"
+    authors:
+      - "Daniel E. Hurtado"
+      - "Axel Osses"
+      - "Rodrigo Quezada"
+    id: "https://arxiv.org/abs/2409.00037"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2024
+    url: "https://arxiv.org/abs/2409.00037"
+    source_category: "arxiv"
+    arxiv: "2409.00037"
+    arxiv_version: "v1"
+    submitted_date: "2024-08-18"
+    language: "en"
+
+classification:
+  arxiv:
+    - "cs.CV"
+    - "cs.NA"
+    - "math.AP"
+    - "math.NA"
+    - "math.OC"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

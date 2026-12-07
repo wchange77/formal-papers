@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-1608.05497"
+  description: "Lean 4 formalization of \"A Novel a priori State Computation Strategy for the Unscented Kalman Filter to Improve Computational Efficiency\" (arXiv:1608.05497)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "A Novel a priori State Computation Strategy for the Unscented Kalman Filter to Improve Computational Efficiency"
+    authors:
+      - "Sanat Biswas"
+      - "Li Qiao"
+      - "Andrew Dempster"
+    id: "https://arxiv.org/abs/1608.05497"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2016
+    url: "https://arxiv.org/abs/1608.05497"
+    source_category: "arxiv"
+    arxiv: "1608.05497"
+    arxiv_version: "v1"
+    submitted_date: "2016-08-19"
+    doi: "10.1109/TAC.2016.2599291"
+    venue: "Volume 62, Issue 4, pp.1852 - 1864, April 2017"
+
+classification:
+  arxiv:
+    - "math.OC"
+    - "math.AP"
+    - "math.DS"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md (Formalization Notes)"
+
+review:
+  status: "agent-reviewed"

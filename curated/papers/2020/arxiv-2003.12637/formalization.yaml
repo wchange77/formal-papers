@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2003.12637"
+  description: "Lean 4 formalization of \"Collaborative Beamforming Under Localization Errors: A Discrete Optimization Approach\" (arXiv:2003.12637v2)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Collaborative Beamforming Under Localization Errors: A Discrete Optimization Approach"
+    authors:
+      - "Erfaun Noorani"
+      - "Yagiz Savas"
+      - "Alec Koppel"
+      - "John Baras"
+      - "Ufuk Topcu"
+      - "Brian M. Sadler"
+    id: "https://arxiv.org/abs/2003.12637"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2020
+    url: "https://arxiv.org/abs/2003.12637"
+    source_category: "arxiv"
+    arxiv: "2003.12637"
+    arxiv_version: "v2"
+    submitted_date: "2020-03-27"
+    updated_date: "2021-03-17"
+    note: "source_tarball_sha256=999ef4c608d99da7acadf1dd1a4715307e81e149c5a16f167b6c10f782fbafb1"
+
+classification:
+  arxiv:
+    - "eess.SP"
+    - "cs.IT"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"
+  notes: "Verified by the Lean 4 kernel under standard Lean axioms."

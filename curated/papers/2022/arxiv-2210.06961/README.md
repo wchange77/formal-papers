@@ -1,0 +1,54 @@
+# Feature-Adaptive Interactive Thresholding of Large 3D Volumes (`arXiv:2210.06961v1`)
+
+Formalization in Lean 4 of the mathematical theory and algorithms of Thomas Lang and Tomas Sauer, *Feature-Adaptive Interactive Thresholding of Large 3D Volumes* (`arXiv:2210.06961v1`, `FAITH_arXiv.tex`).
+
+## Scope
+
+- **Formalized coverage**: All mathematical definitions, optimization formulations, spectral operator-norm bounds, proximal operators, counterexamples, convergence theorems, hyperparameter grid constructions, runtime/memory complexity bounds, and segmentation algorithms in Sections 1 and 3 (`FAITH_arXiv.tex`, `arXiv:2210.06961v1`, lines 1–741) are formalized with zero `sorry`s. Section 2 (`Related Work`, lines 219–266) is a literature review and Section 4 (`Results`, lines 743–927) presents experimental CT segmentation runs on volumetric datasets; neither contains formal mathematical theorems.
+
+## Module Architecture
+
+| Module | Source Section | Summary |
+| :--- | :--- | :--- |
+| [`Papers/arxiv_2210_06961.lean`](Papers/arxiv_2210_06961/) | Root export | Re-exports all nine formalization modules |
+| [`Volume.lean`](Papers/arxiv_2210_06961/Volume.lean) | Section 1 & Section 3 | 3D discrete volumes, local voxel neighborhoods, zero-padded boundary handling, global hard thresholding, and feature-adaptive local thresholds |
+| [`Spectral.lean`](Papers/arxiv_2210_06961/Spectral.lean) | Section 3.1.2 (lines 459–483) | Euclidean matrix-vector linear maps (`Matrix.toEuclideanLin` bridge), Gram positive semidefiniteness, maximal eigenvalue $\EigMax(\FF^T\FF)$, and exact operator norms $\lVert\FF^T\FF + \lambda(1-\mu)\vec{I}\rVert_2 = \EigMax(\FF^T\FF) + \lambda(1-\mu)$ |
+| [`Problem.lean`](Papers/arxiv_2210_06961/Problem.lean) | Section 3 & Section 3.1 | Feasible threshold polytope $\mathcal{C}$, smooth objective $f(\bbeta)$, gradient $\nabla f(\bbeta)$, Lipschitz gradient continuity, strong convexity $\sigma = \lambda(1-\mu)$, `EReal` properness/convexity/l.s.c. regularity, and existence/uniqueness of the global minimizer $\bbeta^* \in \mathcal{C}$ of Equation (3) |
+| [`Proximal.lean`](Papers/arxiv_2210_06961/Proximal.lean) | Section 3.1.1 & 3.1.3 | Coordinatewise soft-thresholding $S_\tau$, orthogonal projection `Optimization.convexProj`, joint proximal operator $\prox_{\iota_{\mathcal{C}} + \tau \|\cdot\|_1}$, `TauCeti.proximalMap` equivalences, and the 2D proximal non-commutativity counterexample |
+| [`InnerDR.lean`](Papers/arxiv_2210_06961/InnerDR.lean) | Section 3.1.3, Algorithm 1 (lines 578–585) | Inner Douglas–Rachford loop (`innerDRShadow`, `innerDRStep`, `innerDRIter`), fixed-point existence, firm nonexpansiveness, and norm convergence to `jointProx` |
+| [`NaiveFBB.lean`](Papers/arxiv_2210_06961/NaiveFBB.lean) | Section 3.1.3 (lines 485–536) | Outer step `faithOuterStep`, `TauCeti.proxGradStep` optimality `TFAE`, naive forward-backward-backward Banach contraction and linear convergence, optimality under , and a concrete suboptimal naive-FBB counterexample |
+| [`Convergence.lean`](Papers/arxiv_2210_06961/Convergence.lean) | Section 3.1.3 (, Theorem 3.1) | Outer proximal-gradient linear contraction rate, Theorem 3.1 (`faithTraining_converges`), finite stopping criteria, inexact nested iteration convergence, and coupled two-loop `nestedFaithIter` convergence |
+| [`Hyperparams.lean`](Papers/arxiv_2210_06961/Hyperparams.lean) | Section 3.2 (lines 602–629) | Regularization path $P_\lambda$, trade-off grid $P_\mu$, zero-solution threshold $\lambda_{\max}(\mu)$, finite grid `hyperparamFinset`, and cross-validation grid-search selector `gridSearchHyperparams` |
+| [`Segmentation.lean`](Papers/arxiv_2210_06961/Segmentation.lean) | Sections 3.3–3.4 | Seed feature/offset extraction, Algorithm 2 (`faithSegmentation`, `faithGridSegmentation`), Remark 3.1 border masking, Algorithm 1 limit link, runtime/memory complexity bounds, and non-degenerate 3D volume witnesses |
+
+## Source Correspondence
+
+| Source Item (`FAITH_arXiv.tex`, `arXiv:2210.06961v1`) | Lean Declarations (`namespace Papers.arxiv_2210_06961`) |
+| :--- | :--- |
+| Definition 1.1 (, lines 163–178) | `GridPos`, `Volume`, `card_gridPos`, `localEnvSet`, `mem_localEnvSet_self`, `mem_localEnvSet_comm` |
+| Global hard thresholding (, lines 185–188) | `hardThreshold`, `hardThreshold_mem_pair`, `hardThreshold_monotone_val`, `hardThreshold_antitone_thresh`, `thresholdVolume` |
+| Feature-adaptive local threshold (, lines 295–303) | `localThreshold`, `localThreshold_zero_weights`, `localThreshold_zero_feature` |
+| Boundary handling (, lines 305–313, 654–656) | `Patch`, `shiftedCoord`, `extractEnv`, `extractEnv_eq_zero_of_outOfBounds`, `IsInteriorVoxel`, `isInteriorVoxel_iff_of_odd`, `extractEnv_of_isInteriorVoxel`, `faithSegmentationZeroBorder`, `faithSegmentationZeroBorder_eq_of_isInteriorVoxel`, `faithSegmentationZeroBorder_eq_zero_of_not_isInteriorVoxel` |
+| Constrained elastic-net problem, Equation (3) (, lines 356–395) | `constraintMatrix`, `constraintBound`, `constraintPolytope`, `nonempty_constraintPolytope`, `convex_constraintPolytope`, `isClosed_constraintPolytope`, `l1Reg`, `polytopeIndicator`, `isProper_faithExtendedObj`, `convex_epigraph_faithExtendedObj`, `lowerSemicontinuous_faithExtendedObj`, `faithCompositeObj`, `faithCompositeObj_eq_sum_elasticNetPenalty`, `faithExtendedObj`, `existsUnique_minimizer_faithProblem`, `existsUnique_minimizer_faithExtendedObj`, `faithMinimizer` |
+| Gradient & Lipschitz constant (, lines 406–483) | `matVecMul`, `matVecMul_eq_toEuclideanLin`, `matVecCLM`, `smoothObj`, `smoothGrad`, `hasFDerivAt_smoothObj`, `maxEigenvalueGram`, `opNorm_matVecCLM_gram_eq`, `opNorm_matVecCLM_gram_add_smul_one_eq_split`, `smoothLipschitz`, `hasLipschitzGrad_smoothObj`, `strongConvexOn_smoothObj` |
+| Proximal operators (lines 422–446) | `softThresholdScalar`, `softThresholdScalar_eq_realSoftThreshold`, `softThresholdVec`, `proximalMap_l1Reg_eq_softThresholdVec`, `norm_convexProj_sub_sq_add_residual_sq_le`, `proximalMap_polytopeIndicator_eq_convexProj`, `jointProx`, `eq_jointProx_iff`, `proximalMap_l1Reg_add_polytopeIndicator_eq_jointProx` |
+| Naive FBB & optimality equivalences (lines 490–532) | `naiveFBBStep`, `naiveFBBIter`, `norm_naiveFBBStep_sub_le`, `existsUnique_fixedPt_naiveFBBStep`, `naiveFBBIter_converges`, `faithOuterStep_fixedPt_tfae`, `naiveFBB_fixedPt_tfae_of_proxCommute`, `naiveFBBFixedPt_eq_faithMinimizer_of_proxCommute`, `exists_naiveFBBFixedPt_ne_faithMinimizer` |
+| Proximal non-commutativity example (, lines 533–542) | `smoothLipschitz_fin2_one`, `faithStepSize_fin2_one`, `counterexample_comp_eq`, `counterexample_joint_eq`, `counterexample_prox_sum_ne_comp`, `counterexample_scaled_comp_eq`, `counterexample_scaled_joint_eq`, `counterexample_scaled_prox_sum_ne_comp`, `proximalMap_counterexample_ne_comp`, `proximalMap_scaled_counterexample_ne_comp` |
+| Algorithm 1 (, lines 557–589) | `innerDRShadow`, `innerDRStep`, `innerDRInit`, `innerDRIter`, `faithStepSize`, `faithOuterStep`, `faithOuterIter`, `nestedInnerStep`, `nestedFaithIter` |
+| Theorem 3.1 & stopping criteria (lines 552–554, 591–600) | `exists_fixedPt_innerDRStep`, `norm_innerDRStep_sub_sq_add_residual_sq_le`, `innerDRIter_tendsto`, `innerDRShadow_tendsto`, `faithOuterIter_eq_proxGradIter`, `norm_faithOuterStep_sub_minimizer_sq_le`, `norm_faithOuterIter_sub_sq_le`, `faithTraining_converges`, `exists_outer_stopping_criterion`, `inexactFaithOuterIter_tendsto`, `exists_nestedFaithIter_tendsto`, `exists_nested_stopping_criterion`, `exists_nontrivial_faithTraining_witness` |
+| Hyperparameter grid search (Section 3.2, lines 602–629) | `defaultMuGrid`, `defaultMuGrid_card`, `mem_defaultMuGrid_bounds`, `defaultKMax`, `lambdaMax`, `lambdaGrid`, `lambdaGrid_zero`, `lambdaGrid_last`, `lambdaGrid_strictMono`, `hyperparamGrid`, `hyperparamFinset`, `gridSearchHyperparams`, `gridSearchHyperparams_valid`, `faithMinimizer_eq_zero_of_ge_lambdaMax` |
+| Algorithm 2 (, lines 662–689) | `seedFeatureMatrix`, `seedTargetOffset`, `faithSegmentation`, `faithGridSegmentation`, `faithSegmentation_eq_limit_of_faithTraining`, `faithSegmentation_val_mem_pair`, `faithSegmentation_eq_hardThreshold_of_zero_feature`, `faithSegmentation_seed_threshold_valid`, `exists_nontrivial_faithSegmentation_witness`, `exists_nontrivial_faithGridSegmentation_witness` |
+| Runtime & memory complexity (Section 3.4, lines 691–740) | `trainingInnerStepsTotal`, `gridSearchRuntimeCost`, `overallRuntimeEstimate`, `overallRuntimeEstimate_isBigO_id`, `trainingMemoryCells`, `trainingMemoryCells_eq_formula`, `classificationMemoryCells`, `trainingMemoryCells_independent_of_volume` |
+
+## Formalization Notes
+
+- **Arithmetic discrepancy in Section 3.1.3 (`FAITH_arXiv.tex:538-541`, `arXiv:2210.06961v1`)**: For $\mathcal{C} = \{(x, y)^T \in \mathbb{R}^2 \mid y \le -2x\}$, $\vec{p} = (1, 3)^T$, $\lambda = 1$, $\mu = 1/2$, and $\delta = L^{-1} = 2/3$, the paper writes $\prox_{\iota_{\mathcal{C}}+g}(\vec{p}) = [-0.4, 0.8]^T \neq [-0.9, 1.9]^T = \prox_{\iota_{\mathcal{C}}}(\prox_g(\vec{p}))$. Here $[-0.9, 1.9]^T \notin \mathcal{C}$ because $1.9 > -2(-0.9) = 1.8$, while $[-0.4, 0.8]^T$ is the joint proximal point at $\tau = 1$ rather than $\tau = \lambda\mu = 1/2$ or $\tau = \delta\lambda\mu = 1/3$. Both regimes still satisfy the qualitative non-commutativity claim: the exact values are $(-7/10, 7/5) \neq (-9/10, 9/5)$ unscaled (`Papers.arxiv_2210_06961.counterexample_joint_eq`, `counterexample_comp_eq`, `counterexample_prox_sum_ne_comp`, `proximalMap_counterexample_ne_comp`) and $(-4/5, 8/5) \neq (-14/15, 28/15)$ step-scaled at $\delta = 2/3$ (`counterexample_scaled_joint_eq`, `counterexample_scaled_comp_eq`, `counterexample_scaled_prox_sum_ne_comp`, `proximalMap_scaled_counterexample_ne_comp`), alongside the explicit disproof theorems `Papers.arxiv_2210_06961.paper_comp_not_mem_counterexampleSet`, `Papers.arxiv_2210_06961.counterexample_comp_ne_paper_value`, `Papers.arxiv_2210_06961.counterexample_joint_ne_paper_value`, `Papers.arxiv_2210_06961.counterexample_scaled_comp_ne_paper_value`, `Papers.arxiv_2210_06961.counterexample_scaled_joint_ne_paper_value`, and the $\tau = 1$ identity `Papers.arxiv_2210_06961.counterexample_joint_tau_one_eq`.
+
+## Source & Attribution
+
+- **Title**: Feature-Adaptive Interactive Thresholding of Large 3D Volumes
+- **Authors**: Thomas Lang, Tomas Sauer
+- **arXiv Identifier**: `arXiv:2210.06961v1` (<https://arxiv.org/abs/2210.06961>)
+- **Copyright**: Copyright (c) 2022 the author(s)
+- **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, <https://creativecommons.org/licenses/by/4.0/>; legal code at <https://creativecommons.org/licenses/by/4.0/legalcode>), provided without warranties.
+- **Modifications**: Mathematical definitions, statements, and proofs from `FAITH_arXiv.tex` (`arXiv:2210.06961v1`) were translated and formalized in Lean 4. No endorsement by the original authors is implied.

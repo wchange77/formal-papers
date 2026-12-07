@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2512.20108"
+  description: "Lean 4 formalization of \"Generative Spectrum Cartography: Unified Reconstruction and Active Sensing via Diffusion Models\" (arXiv:2512.20108)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Generative Spectrum Cartography: Unified Reconstruction and Active Sensing via Diffusion Models"
+    authors:
+      - "Yuntong Gu"
+      - "Xiangming meng"
+      - "Zhiyuan Lin"
+      - "Sheng Wu"
+      - "Linling Kuang"
+    id: "https://arxiv.org/abs/2512.20108"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2512.20108"
+    source_category: "arxiv"
+    arxiv: "2512.20108"
+    arxiv_version: "v2"
+    submitted_date: "2026-06-02"
+    updated_date: "2026-06-03"
+    venue: "arXiv cs.IT (2026)"
+    note: "source_tarball_sha256=4b7d9dc7df706aee84b0b28baf3458cc13e43cbd5bdb6fdab15c25de1e46a149"
+
+classification:
+  arxiv:
+    - "cs.IT"
+    - "eess.SP"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

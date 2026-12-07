@@ -1,0 +1,57 @@
+{
+  "snapshot_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T01:53:21Z",
+  "upstream_manifest": {
+    "built_at": "2026-12-06T09:29:09Z",
+    "pinned_tag": "v4.36.0",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "total_catalog_papers": 24205
+  },
+  "scorer": "Karpo Decision 4B (ubuntu Qwen3.5-4B)",
+  "core_threshold": 0.15,
+  "candidate_pool_size": 3970,
+  "counts": {
+    "core": 213,
+    "support": 1655,
+    "total_selected": 1868,
+    "irrelevant_in_pool": 2102,
+    "synced_core_source_dirs": 212,
+    "delta_new_core": 213,
+    "delta_new_support": 1655
+  },
+  "by_track": {
+    "slam_loc": {
+      "core": 54,
+      "support": 12
+    },
+    "tracking_hci": {
+      "core": 4,
+      "support": 0
+    },
+    "vision_3d": {
+      "core": 34,
+      "support": 33
+    },
+    "optics_display": {
+      "core": 6,
+      "support": 3
+    },
+    "edge_ai": {
+      "core": 49,
+      "support": 171
+    },
+    "runtime_sys": {
+      "core": 17,
+      "support": 2
+    },
+    "audio_signal": {
+      "core": 12,
+      "support": 8
+    },
+    "math_control": {
+      "core": 37,
+      "support": 1426
+    }
+  },
+  "previous_snapshot": null
+}

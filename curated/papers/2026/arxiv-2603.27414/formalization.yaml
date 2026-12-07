@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv-2603.27414"
+  description: "Lean 4 formalization of \"Multiple-Prediction-Powered Inference\" (arxiv:2603.27414)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Multiple-Prediction-Powered Inference"
+    authors:
+      - "Charlie Cowen-Breen"
+      - "Alekh Agarwal"
+      - "Stephen Bates"
+      - "William W. Cohen"
+      - "Jacob Eisenstein"
+      - "Amir Globerson"
+      - "Adam Fisch"
+    id: "arxiv:2603.27414"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2603.27414"
+    source_category: "arxiv"
+    arxiv: "2603.27414"
+    arxiv_version: "v1"
+    submitted_date: "2026-03-28"
+
+classification:
+  arxiv:
+    - "math.ST"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "Six repairable discrepancies in arXiv:2603.27414v1 are documented with verified counterexample theorems and sharp repairs under Formalization Notes in Papers/arxiv-2603.27414/README.md."
+
+review:
+  status: "agent-reviewed"

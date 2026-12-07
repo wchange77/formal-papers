@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv-2207.03384"
+  description: "Lean 4 formalization of \"Efficient Pruning for Machine Learning Under Homomorphic Encryption\" (arxiv:2207.03384v1)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Efficient Pruning for Machine Learning Under Homomorphic Encryption"
+    authors:
+      - "Ehud Aharoni"
+      - "Moran Baruch"
+      - "Pradip Bose"
+      - "Alper Buyuktosunoglu"
+      - "Nir Drucker"
+      - "Subhankar Pal"
+      - "Tomer Pelleg"
+      - "Kanthi Sarpatwar"
+      - "Hayim Shaul"
+      - "Omri Soceanu"
+      - "Roman Vaculin"
+    id: "arxiv:2207.03384"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2022
+    url: "https://arxiv.org/abs/2207.03384"
+    source_category: "arxiv"
+    arxiv: "2207.03384"
+    arxiv_version: "v1"
+    doi: "10.1007/978-3-031-51482-1_11"
+    language: "en"
+    note: "Formalizes arXiv:2207.03384v1 (single-file 2022 preprint staged in .source/main.tex), open-access under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"

@@ -1,3 +1,12 @@
+<!-- xr-curated-banner -->
+> **AI MR/AR 眼镜形式化论文精选 Fork（持续更新）**  
+> 本仓 Fork 自 `google-deepmind/formal-papers`，在保留上游 `PaperLib` 的基础上，新增 [`curated/`](curated/README.md) 目录，使用 Ubuntu **Karpo Decision 4B** 决策模型筛选出面向 **SLAM/6DoF 定位、手部/眼动追踪、3D 视觉与渲染、光学显示、端侧 AI 压缩、实时 Runtime 与调度、空间音频、底层数学与控制理论** 的形式化论文。  
+> - **最新日期快照**：[`curated/2026-12-07/`](curated/2026-12-07/README.md)（Core **213 篇** + Support **1,655 篇**，共 **1,868 篇**）  
+> - **本仓已同步核心论文 Lean 4 源码**：[`curated/papers/`](curated/papers/)（**212 篇**独立 Lean 包）  
+> - **一键增量更新脚本**：[`curated/scripts/update_curated.py`](curated/scripts/update_curated.py) · [`sync_core_papers.py`](curated/scripts/sync_core_papers.py)
+
+---
+
 # Formal Papers & PaperLib
 
 **Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lean 4**, built on **PaperLib**, a shared library of reusable definitions, structures, and theorems.

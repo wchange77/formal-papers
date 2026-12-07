@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2004.14180"
+  description: "Lean 4 formalization of \"Quantized Adam with Error Feedback\" (arXiv:2004.14180)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Quantized Adam with Error Feedback"
+    authors:
+      - "Congliang Chen"
+      - "Li Shen"
+      - "Haozhi Huang"
+      - "Wei Liu"
+    id: "https://arxiv.org/abs/2004.14180"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2020
+    url: "https://arxiv.org/abs/2004.14180"
+    source_category: "arxiv"
+    arxiv: "2004.14180"
+    arxiv_version: "v2"
+    submitted_date: "2020-04-29"
+    updated_date: "2021-06-15"
+    note: "source_tarball_sha256=9e307be78dc8451a75896f7e2a2541cee21e7d1153824eeca10a6e0c50feed7e"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "cs.DC"
+    - "math.OC"
+    - "stat.ML"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

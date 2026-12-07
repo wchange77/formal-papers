@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2610.07893"
+  description: "Lean 4 formalization of \"Time-Efficient Active Bearing-Only Localization with Reception and Coverage Guarantees\" (arXiv:2610.07893)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Time-Efficient Active Bearing-Only Localization with Reception and Coverage Guarantees"
+    authors:
+      - "Ao Xiao"
+      - "Fangfang Zhou"
+      - "Qiteng Guo"
+    id: "https://arxiv.org/abs/2610.07893"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2610.07893"
+    source_category: "arxiv"
+    arxiv: "2610.07893"
+    submitted_date: "2026-10-06"
+    updated_date: "2026-10-07"
+
+classification:
+  arxiv:
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md"
+
+review:
+  status: "agent-reviewed"

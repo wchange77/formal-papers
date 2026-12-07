@@ -1,0 +1,28 @@
+# Square Root Gauss-Newton iLQR
+
+Lean 4 formalization of Maximilian Haas-Heger and Jur van den Berg, *Square Root Gauss-Newton iLQR* (`arXiv:2609.21053v1`), proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) inside `namespace Papers.arxiv_2609_21053`.
+
+## Source & Attribution
+
+- **Title**: *Square Root Gauss-Newton iLQR*
+- **Author(s)**: Maximilian Haas-Heger, Jur van den Berg
+- **Copyright**: Copyright © 2026 Maximilian Haas-Heger, Jur van den Berg (retained under CC BY 4.0).
+- **Source**: https://arxiv.org/abs/2609.21053 (`arXiv:2609.21053v1`); arXiv math.OC (2026)
+- **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
+- **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+
+## Overview & Scope
+
+All mathematical definitions, constructions, algebraic identities, positive-semidefiniteness invariants, algorithmic equivalences, complexity bounds, constrained augmented-Lagrangian extensions, and general-cost eigendecomposition formulas from Sections 2–6 and Appendix A of `source.tex` (`arXiv:2609.21053v1`) are formalized in Lean 4 on `EuclideanSpace ℝ (Fin d)` and `Matrix` carriers with zero `sorry`s and under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). Empirical floating-point timing curves and randomized multi-start solver plots in Section 6 (Figs. 1–2, which are purely numerical illustrations not required for any mathematical definition or proof) are outside the scope of formal proof, while the underlying bimanual three-link kinematic-chain model, diagonal-ratio health check, and $\sqrt{\mu}$ condition-number scaling laws are proved formally.
+
+## Module Map
+
+- [`Papers/arxiv_2609_21053.lean`](Papers/arxiv_2609_21053/): Root umbrella module re-exporting all seven modules below.
+- [`Papers/arxiv_2609_21053/ProblemAndBellman.lean`](Papers/arxiv_2609_21053/ProblemAndBellman.lean): Discrete-time nonlinear trajectory optimization (`\label{sec:problem}`, Eqs. `(1)`–`(8)`), weighted least-squares Gauss-Newton costs, stacked square-root residual cancellation-free cost differences (Section 4.3, Footnote 4), Bellman value and action-value recursions, and a coupled two-dimensional two-step benchmark.
+- [`Papers/arxiv_2609_21053/GaussNewtonApproximation.lean`](Papers/arxiv_2609_21053/GaussNewtonApproximation.lean): Local dynamics linearization, residual linearization, augmented cost quadratization (Section 3.1, Eqs. `(9)`–`(14)`), exact gradient and nominal-value preservation, full-column-rank control Hessian positive definiteness, and the true second-order Hessian decomposition (Section 3.4, Eq. `(20)`) with an explicit indefinite Schur-complement counterexample.
+- [`Papers/arxiv_2609_21053/BlockCholeskyQR.lean`](Papers/arxiv_2609_21053/BlockCholeskyQR.lean): Upper-triangular Cholesky factor uniqueness and $\pm 1$ diagonal sign-uniqueness, spectral condition-number squaring $\kappa(U^T U) = \kappa(U)^2$, triangular diagonal-ratio condition bounds and singularity detection (Section 6), $2 \times 2$ block Cholesky–Schur extraction around positive-definite $(0,0)$ pivots (`\label{sec:cholesky_schur}`, Eqs. `(23)`–`(27)`), singular-Schur non-uniqueness witness, and universal Q-less QR upper-triangularization (`\label{sec:computing_sqrt_q}`, Eq. `(28)`).
+- [`Papers/arxiv_2609_21053/StandardILQR.lean`](Papers/arxiv_2609_21053/StandardILQR.lean): Standard Gauss-Newton iLQR backward Riccati recursion (Section 3.2, Eqs. `(15)`–`(20)`), inductive positive semidefiniteness of the full augmented cost-to-go matrices $\mathbf{S}_t$ and action-value matrices $\mathbf{Q}_t$ (Section 3.4), forward pass (`\label{sec:forwardpass}`, Eqs. `(21)`–`(22)`), exact quadratic dependence of the linearized model cost on step size $\alpha$ (Footnotes 2–3), directional derivative $d$, and Armijo line-search sufficient decrease.
+- [`Papers/arxiv_2609_21053/SquareRootILQR.lean`](Papers/arxiv_2609_21053/SquareRootILQR.lean): Single-QR square-root Gauss-Newton iLQR backward pass (`\label{sec:sqrt}`, Eq. `(28)`, Section 4.3), exact algebraic equivalence with standard Gauss-Newton iLQR across all time steps and forward-pass rollouts, extraction of $-d$ from the rightmost column of $U_{01}$, and floating-point complexity crossover analysis (Section 4.4, Eq. `(30)`).
+- [`Papers/arxiv_2609_21053/ConstrainedILQR.lean`](Papers/arxiv_2609_21053/ConstrainedILQR.lean): Constrained trajectory optimization via the augmented Lagrangian method (`\label{sec:constraints}`, Eqs. `(31)`–`(36)`), idempotent active-set indicator matrix $D_t$ (Footnote 5), exact first-order agreement of the Gauss-Newton constraint linearization, equivalence of the three-block stacked QR backward pass, planar bimanual three-link manipulator kinematic closure, and $\mathcal{O}(\sqrt{\mu})$ condition-number scaling.
+- [`Papers/arxiv_2609_21053/GeneralCostSquareRoot.lean`](Papers/arxiv_2609_21053/GeneralCostSquareRoot.lean): General-cost square-root iLQR (`\label{sec:general}`, Eqs. `(37)`–`(41)`) via symmetric cost-Hessian eigendecomposition, nearest positive-semidefinite square-root projection, and separated gradient and scalar propagation equivalent to the full Riccati update.

@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2506.03276"
+  description: "Lean 4 formalization of \"Guided modes of helical waveguides\" (arXiv:2506.03276)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Guided modes of helical waveguides"
+    authors:
+      - "Jay Gopalakrishnan"
+      - "Michael Neunteufel"
+    id: "https://arxiv.org/abs/2506.03276"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2506.03276"
+    source_category: "arxiv"
+    arxiv: "2506.03276"
+    arxiv_version: "v1"
+    submitted_date: "2025-06-03"
+    updated_date: "2025-09-19"
+    doi: "10.1016/j.wavemoti.2025.103621"
+    note: "source_tarball_sha256=0a2ec04218b7bf65517bdd01f3f794b34931dbac9293cda872ccea9c8a1f2bdc"
+
+classification:
+  arxiv:
+    - "physics.optics"
+    - "cs.NA"
+    - "math.NA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

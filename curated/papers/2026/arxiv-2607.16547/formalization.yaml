@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2607.16547"
+  description: "Lean 4 formalization of \"Projective Maximum Entropy: Universality and Acceptance-Region Calibration\" (arXiv:2607.16547v1)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Projective Maximum Entropy: Universality and Acceptance-Region Calibration"
+    authors:
+      - "Hideitsu Hino"
+    id: "https://arxiv.org/abs/2607.16547"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2026
+    url: "https://arxiv.org/abs/2607.16547"
+    source_category: "arxiv"
+    arxiv: "2607.16547"
+    arxiv_version: "v1"
+    submitted_date: "2026-07-17"
+    updated_date: "2026-07-21"
+
+classification:
+  arxiv:
+    - "math.ST"
+    - "stat.ML"
+    - "stat.TH"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See ## Formalization Notes in README.md: Slater's interior moment condition in Theorem 2 and Corollary 2 (exists_qExpDensity_ae_of_mem_argmaxSet, exists_expFamilyDensity_ae_of_mem_argmaxSet_shannon, exists_expFamilyDensity_ae_of_mem_argmaxSet_twoIntegralScore_log_branch), the 0 < ∫ p q^γ positivity guard in logHolderDiv_eq_zero_iff, and the z = 0 boundary condition in Lemma 1 (holderCompositeScore_radial_invariant_iff and holderCompositeScore_radial_invariant_iff_of_disjoint)."
+
+review:
+  status: "agent-reviewed"

@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2406.04068"
+  description: "Lean 4 formalization of \"Reassessing How to Compare and Improve the Calibration of Machine Learning Models\" (arXiv:2406.04068)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Reassessing How to Compare and Improve the Calibration of Machine Learning Models"
+    authors:
+      - "Muthu Chidambaram"
+      - "Rong Ge"
+    id: "https://arxiv.org/abs/2406.04068"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2024
+    url: "https://arxiv.org/abs/2406.04068"
+    source_category: "arxiv"
+    arxiv: "2406.04068"
+    arxiv_version: "v1"
+    submitted_date: "2024-06-06"
+    updated_date: "2025-02-23"
+    venue: "arXiv cs.LG (2024)"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "math.ST"
+    - "stat.ML"
+    - "stat.TH"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

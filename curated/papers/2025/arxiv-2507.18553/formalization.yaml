@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2507.18553"
+  description: "Lean 4 formalization of \"The Geometry of LLM Quantization: GPTQ as Babai's Nearest Plane Algorithm\" (arXiv:2507.18553)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "The Geometry of LLM Quantization: GPTQ as Babai's Nearest Plane Algorithm"
+    authors:
+      - "Jiale Chen"
+      - "Yalda Shabanzadeh"
+      - "Elvir Crnčević"
+      - "Torsten Hoefler"
+      - "Dan Alistarh"
+    id: "https://arxiv.org/abs/2507.18553"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2507.18553"
+    source_category: "arxiv"
+    arxiv: "2507.18553"
+    arxiv_version: "v4"
+    submitted_date: "2026-05-13"
+    updated_date: "2026-07-30"
+    venue: "International Conference on Learning Representations, 2026, pp. 122653-122695"
+    note: "source_tarball_sha256=e04f15ec7955694ce79ca229fafa6c37ac52e83e55251ac4a58d235e3e734d39"
+
+classification:
+  arxiv:
+    - "cs.LG"
+    - "cs.DS"
+    - "cs.IT"
+    - "math.IT"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"

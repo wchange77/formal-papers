@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2302.02214"
+  description: "Lean 4 formalization of \"Variational multichannel multiclass segmentation using unsupervised lifting with CNNs\" (arXiv:2302.02214)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Variational multichannel multiclass segmentation using unsupervised lifting with CNNs"
+    authors:
+      - "Nadja Gruber"
+      - "Johannes Schwab"
+      - "Sebastien Court"
+      - "Elke Gizewski"
+      - "Markus Haltmeier"
+    id: "https://arxiv.org/abs/2302.02214"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2023
+    url: "https://arxiv.org/abs/2302.02214"
+    source_category: "arxiv"
+    arxiv: "2302.02214"
+    arxiv_version: "v2"
+    submitted_date: "2023-02-04"
+    updated_date: "2023-06-16"
+    note: "source_tarball_sha256=6ccbb44c8c809790328582f02072ea083c42107683a9a65e92da7f40bd18d1d2"
+
+classification:
+  arxiv:
+    - "cs.CV"
+    - "cs.NA"
+    - "math.FA"
+    - "math.NA"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md"
+
+review:
+  status: "agent-reviewed"

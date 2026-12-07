@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-2507.14653"
+  description: "Lean 4 formalization of \"Neural Event-Triggered Control with Optimal Scheduling\" (arXiv:2507.14653v1)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Neural Event-Triggered Control with Optimal Scheduling"
+    authors:
+      - "Luan Yang"
+      - "Jingdong Zhang"
+      - "Qunxi Zhu"
+      - "Wei Lin"
+    id: "https://arxiv.org/abs/2507.14653"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2025
+    url: "https://arxiv.org/abs/2507.14653"
+    source_category: "arxiv"
+    arxiv: "2507.14653"
+    arxiv_version: "v1"
+    submitted_date: "2025-07-19"
+    updated_date: "2025-07-19"
+    venue: "Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:71569-71592, 2025"
+    note: "source_tarball_sha256=ea13850b8a72b6c379812496a75e3a2f6fa9307141a37d82cdba3b93bfaf3a5a"
+
+classification:
+  arxiv:
+    - "math.OC"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md#formalization-notes"
+
+review:
+  status: "agent-reviewed"
