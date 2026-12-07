@@ -5,6 +5,8 @@
 > **决策筛选引擎**：`Karpo Decision 4B (ubuntu Qwen3.5-4B)`（一阶段高召回预筛 **3,970 篇** → 二阶段 Karpo Decision 4B 逐篇概率打分；`Core` 判定口径：非无关且 `p_core >= 0.15` 或 `argmax=core`，其余 `support` 归入底层支撑）  
 > **本仓已同步核心论文源码**：**212 篇**（位于 [`curated/papers/`](../papers/)）
 
+> **Excel 逐篇摘要解读表**：[`formal_papers_xr_2026-12-07.xlsx`](formal_papers_xr_2026-12-07.xlsx)（含全部 213 篇 Core + 1,655 篇 Support 的中文简要解读、AI 眼镜价值与原文 Abstract）  
+
 ## 一、本期收录总览
 
 | 分级 | 篇数 | 占全库比例 | 较上期新增 | 数据文件 |

@@ -5,6 +5,8 @@
 - **最新一期快照**：[`2026-12-07`](2026-12-07/README.md)（Core **213 篇** + Support **1,655 篇**，已同步 **212 篇**核心 Lean 源码到 [`curated/papers/`](papers/)）
 - **PaperLib 相关基础库映射**：[`paperlib_relevant.md`](2026-12-07/paperlib_relevant.md)
 
+- **2026-12-07 逐篇 Abstract 中文解读 Excel**：[`curated/2026-12-07/formal_papers_xr_2026-12-07.xlsx`](2026-12-07/formal_papers_xr_2026-12-07.xlsx)（1.12 MB，4 工作表，全量 1,868 篇）
+
 ## 版本与日期历史
 
 | 快照日期 | 上游目录时间 | 全库篇数 | Core（核心） | Support（支撑） | 已同步核心源码 | 查看 |
